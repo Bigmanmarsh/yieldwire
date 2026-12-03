@@ -2,6 +2,72 @@
   "events": [
     {
       "type": "TVL_SHIFT",
+      "poolId": "a5fab52f-73fa-4f44-9c09-9af1eb20996c",
+      "pool": {
+        "id": "a5fab52f-73fa-4f44-9c09-9af1eb20996c",
+        "project": "morpho-blue",
+        "symbol": "SPARKUSDC",
+        "tvl": 93278230,
+        "apy": 4.27014,
+        "apyBase": 4.27014,
+        "apyReward": 0,
+        "apyPct1D": 0.35762,
+        "underlyingTokens": [
+          "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+        ]
+      },
+      "before": {
+        "tvl": 3323683,
+        "ts": 1796319093625
+      },
+      "after": {
+        "tvl": 93278230
+      },
+      "delta": 2706.47,
+      "trigger": "TVL moved ≥ 25% vs ~24h ago",
+      "id": "EVT-1420",
+      "ts": "2026-12-03T21:23:24.827Z",
+      "factLine": "SPARKUSDC (morpho-blue) on Base: TVL moved from $3.3M to $93.3M (+2706.47% vs ~24h ago). APY is 4.27014%. Source: DeFiLlama yields endpoint.",
+      "source": {
+        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
+        "fields": [
+          "pool (id)",
+          "chain",
+          "project",
+          "symbol",
+          "stablecoin",
+          "tvlUsd",
+          "underlyingTokens",
+          "apy",
+          "apyBase",
+          "apyReward",
+          "apyPct1D"
+        ],
+        "fetchedAt": "2026-12-03T21:23:24.827Z"
+      },
+      "summary": {
+        "text": null,
+        "source": "keyless — no LLM configured"
+      },
+      "rawFile": "raw-base-stable-2026-12-03T21-23-24.json",
+      "crosscheckEntry": null,
+      "crossRef": {
+        "claims": [
+          {
+            "id": "TVL",
+            "claim": "TVL $93,278,230",
+            "verdict": "UNVERIFIED",
+            "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
+            "via": "awaiting on-chain cross-check",
+            "link": null
+          }
+        ],
+        "sources": [],
+        "checkedAt": "2026-12-03T21:23:24.827Z"
+      }
+    },
+    {
+      "type": "TVL_SHIFT",
       "poolId": "ca125e22-b9c3-5422-b8e2-49e104121f77",
       "pool": {
         "id": "ca125e22-b9c3-5422-b8e2-49e104121f77",
@@ -37827,73 +37893,6 @@
           }
         ],
         "checkedAt": "2026-10-17T01:24:42.530Z"
-      }
-    },
-    {
-      "type": "APY_COLLAPSE",
-      "poolId": "437a4c66-b5a7-416b-853a-565433679627",
-      "pool": {
-        "id": "437a4c66-b5a7-416b-853a-565433679627",
-        "project": "zircuit-finance",
-        "symbol": "ZVUSDC",
-        "tvl": 1428442,
-        "apy": 6.63436,
-        "apyBase": 6.63436,
-        "apyReward": null,
-        "apyPct1D": -9.89466,
-        "underlyingTokens": [
-          "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
-        ]
-      },
-      "before": {
-        "apy": 12.84595,
-        "tvl": 1428280
-      },
-      "after": {
-        "apy": 6.63436,
-        "tvl": 1428442
-      },
-      "delta": -6.21,
-      "trigger": "APY fell ≥ 2 percentage points between consecutive scans",
-      "id": "EVT-0920",
-      "ts": "2026-10-17T00:23:44.554Z",
-      "factLine": "ZVUSDC (zircuit-finance) on Base: APY moved from 12.84595% to 6.63436% (-6.21 percentage points). TVL $1.4M. Source: DeFiLlama yields endpoint.",
-      "source": {
-        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
-        "fields": [
-          "pool (id)",
-          "chain",
-          "project",
-          "symbol",
-          "stablecoin",
-          "tvlUsd",
-          "underlyingTokens",
-          "apy",
-          "apyBase",
-          "apyReward",
-          "apyPct1D"
-        ],
-        "fetchedAt": "2026-10-17T00:23:44.554Z"
-      },
-      "summary": {
-        "text": null,
-        "source": "keyless — no LLM configured"
-      },
-      "rawFile": "raw-base-stable-2026-10-17T00-23-44.json",
-      "crosscheckEntry": null,
-      "crossRef": {
-        "claims": [
-          {
-            "id": "TVL",
-            "claim": "TVL $1,428,442",
-            "verdict": "UNVERIFIED",
-            "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
-            "via": "awaiting on-chain cross-check",
-            "link": null
-          }
-        ],
-        "sources": [],
-        "checkedAt": "2026-10-17T00:23:44.554Z"
       }
     }
   ]
