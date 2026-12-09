@@ -1,6 +1,72 @@
 {
   "events": [
     {
+      "type": "TVL_SHIFT",
+      "poolId": "2d3b68a8-33d3-47e0-a4c0-0bafef4b01d5",
+      "pool": {
+        "id": "2d3b68a8-33d3-47e0-a4c0-0bafef4b01d5",
+        "project": "morpho-blue",
+        "symbol": "USDE",
+        "tvl": 85344719,
+        "apy": 4.75,
+        "apyBase": 0,
+        "apyReward": 4.75,
+        "apyPct1D": 0,
+        "underlyingTokens": [
+          "0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34"
+        ]
+      },
+      "before": {
+        "tvl": 63050301,
+        "ts": 1796780692647
+      },
+      "after": {
+        "tvl": 85344719
+      },
+      "delta": 35.36,
+      "trigger": "TVL moved ≥ 25% vs ~24h ago",
+      "id": "EVT-1481",
+      "ts": "2026-12-09T04:26:11.013Z",
+      "factLine": "USDE (morpho-blue) on Base: TVL moved from $63.1M to $85.3M (+35.36% vs ~24h ago). APY is 4.75%. Source: DeFiLlama yields endpoint.",
+      "source": {
+        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
+        "fields": [
+          "pool (id)",
+          "chain",
+          "project",
+          "symbol",
+          "stablecoin",
+          "tvlUsd",
+          "underlyingTokens",
+          "apy",
+          "apyBase",
+          "apyReward",
+          "apyPct1D"
+        ],
+        "fetchedAt": "2026-12-09T04:26:11.013Z"
+      },
+      "summary": {
+        "text": null,
+        "source": "keyless — no LLM configured"
+      },
+      "rawFile": "raw-base-stable-2026-12-09T04-26-11.json",
+      "crosscheckEntry": null,
+      "crossRef": {
+        "claims": [
+          {
+            "id": "TVL",
+            "claim": "TVL $85,344,719",
+            "verdict": "UNVERIFIED",
+            "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
+            "via": "awaiting on-chain cross-check",
+            "link": null
+          }
+        ],
+        "sources": [],
+        "checkedAt": "2026-12-09T04:26:11.013Z"
+      }
+    },
+    {
       "type": "APY_COLLAPSE",
       "poolId": "724759e3-48d8-4ff6-ba11-505694cc2303",
       "pool": {
@@ -36446,72 +36512,6 @@
           }
         ],
         "checkedAt": "2026-10-21T20:23:15.903Z"
-      }
-    },
-    {
-      "type": "TVL_SHIFT",
-      "poolId": "10fadc11-509a-513e-834c-138f893e7f83",
-      "pool": {
-        "id": "10fadc11-509a-513e-834c-138f893e7f83",
-        "project": "morpho-blue",
-        "symbol": "SOUSDC",
-        "tvl": 2059974,
-        "apy": 4.68792,
-        "apyBase": 4.68792,
-        "apyReward": 0,
-        "apyPct1D": 0.05482,
-        "underlyingTokens": [
-          "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
-        ]
-      },
-      "before": {
-        "tvl": 1049260,
-        "ts": 1792528573416
-      },
-      "after": {
-        "tvl": 2059974
-      },
-      "delta": 96.33,
-      "trigger": "TVL moved ≥ 25% vs ~24h ago",
-      "id": "EVT-0978",
-      "ts": "2026-10-21T19:22:27.225Z",
-      "factLine": "SOUSDC (morpho-blue) on Base: TVL moved from $1.0M to $2.1M (+96.33% vs ~24h ago). APY is 4.68792%. Source: DeFiLlama yields endpoint.",
-      "source": {
-        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
-        "fields": [
-          "pool (id)",
-          "chain",
-          "project",
-          "symbol",
-          "stablecoin",
-          "tvlUsd",
-          "underlyingTokens",
-          "apy",
-          "apyBase",
-          "apyReward",
-          "apyPct1D"
-        ],
-        "fetchedAt": "2026-10-21T19:22:27.225Z"
-      },
-      "summary": {
-        "text": null,
-        "source": "keyless — no LLM configured"
-      },
-      "rawFile": "raw-base-stable-2026-10-21T19-22-27.json",
-      "crosscheckEntry": null,
-      "crossRef": {
-        "claims": [
-          {
-            "id": "TVL",
-            "claim": "TVL $2,059,974",
-            "verdict": "UNVERIFIED",
-            "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
-            "via": "awaiting on-chain cross-check",
-            "link": null
-          }
-        ],
-        "sources": [],
-        "checkedAt": "2026-10-21T19:22:27.225Z"
       }
     }
   ]
