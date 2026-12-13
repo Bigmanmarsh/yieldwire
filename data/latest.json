@@ -1,7 +1,7 @@
 {
-  "ts": "2026-12-13T16:19:31.468Z",
+  "ts": "2026-12-13T16:24:33.365Z",
   "run": "555",
-  "cycle": 2,
+  "cycle": 3,
   "thresholds": {
     "chain": "Base",
     "tvlFloor": 500000,
@@ -18,11 +18,11 @@
       "id": "062ba2ef-c132-4989-8e67-0ea2ebd37888",
       "project": "harvest-finance",
       "symbol": "USDC",
-      "tvl": 1524793,
+      "tvl": 1524840,
       "apy": 32.06,
       "apyBase": 32.06,
       "apyReward": null,
-      "apyPct1D": -0.36,
+      "apyPct1D": -0.37,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -30,11 +30,13 @@
       "hist": {
         "apy": [
           32.06,
+          32.06,
           32.06
         ],
         "tvl": [
           1524793,
-          1524793
+          1524793,
+          1524840
         ]
       }
     },
@@ -42,11 +44,11 @@
       "id": "ae3397ed-1f0f-4aa4-ab62-44413ea8cd9e",
       "project": "veranta",
       "symbol": "USDC",
-      "tvl": 9141117,
-      "apy": 22.52406,
-      "apyBase": 22.52406,
+      "tvl": 9141311,
+      "apy": 22.52353,
+      "apyBase": 22.52353,
       "apyReward": null,
-      "apyPct1D": -0.85182,
+      "apyPct1D": -0.85505,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -54,11 +56,13 @@
       "hist": {
         "apy": [
           22.52406,
-          22.52406
+          22.52406,
+          22.52353
         ],
         "tvl": [
           9141117,
-          9141117
+          9141117,
+          9141311
         ]
       }
     },
@@ -66,11 +70,11 @@
       "id": "0fce1c82-7429-451f-a41f-301fb9b28075",
       "project": "morpho-blue",
       "symbol": "BITMXNBP",
-      "tvl": 2235840,
-      "apy": 9.50115,
-      "apyBase": 1.33879,
-      "apyReward": 8.16235,
-      "apyPct1D": -0.02661,
+      "tvl": 2235789,
+      "apy": 9.50092,
+      "apyBase": 1.3387,
+      "apyReward": 8.16221,
+      "apyPct1D": -0.0234,
       "underlyingTokens": [
         "0xF197FFC28c23E0309B5559e7a166f2c6164C80aA"
       ],
@@ -78,11 +82,13 @@
       "hist": {
         "apy": [
           9.50115,
-          9.50115
+          9.50115,
+          9.50092
         ],
         "tvl": [
           2235840,
-          2235840
+          2235840,
+          2235789
         ]
       }
     },
@@ -90,11 +96,11 @@
       "id": "89c36167-17ae-571a-8adf-fca819b3a600",
       "project": "morpho-blue",
       "symbol": "NOONECOUSDC",
-      "tvl": 4199439,
-      "apy": 9.36083,
-      "apyBase": 6.10623,
-      "apyReward": 3.2546,
-      "apyPct1D": 0.65358,
+      "tvl": 4199426,
+      "apy": 9.36658,
+      "apyBase": 6.11199,
+      "apyReward": 3.25459,
+      "apyPct1D": 0.65622,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -102,11 +108,13 @@
       "hist": {
         "apy": [
           9.36083,
-          9.36083
+          9.36083,
+          9.36658
         ],
         "tvl": [
           4199439,
-          4199439
+          4199439,
+          4199426
         ]
       }
     },
@@ -114,7 +122,7 @@
       "id": "79788d49-3f2f-4dd3-ac58-50c191486b6f",
       "project": "zerobase-cedefi",
       "symbol": "USDC",
-      "tvl": 10520242,
+      "tvl": 10520087,
       "apy": 9,
       "apyBase": 7,
       "apyReward": 2,
@@ -125,6 +133,7 @@
       "logo": "https://coin-images.coingecko.com/coins/images/6319/small/USDC.png?1769615602",
       "hist": {
         "apy": [
+          9,
           9,
           9,
           9,
@@ -270,7 +279,8 @@
           10519873,
           10519873,
           10520242,
-          10520242
+          10520242,
+          10520087
         ]
       }
     },
@@ -278,11 +288,11 @@
       "id": "ca125e22-b9c3-5422-b8e2-49e104121f77",
       "project": "morpho-blue",
       "symbol": "RE7VENICEUSDC",
-      "tvl": 7167229,
-      "apy": 8.58093,
-      "apyBase": 2.88126,
-      "apyReward": 5.69967,
-      "apyPct1D": 0.33356,
+      "tvl": 7167416,
+      "apy": 8.57686,
+      "apyBase": 2.83641,
+      "apyReward": 5.74045,
+      "apyPct1D": 0.33564,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -290,11 +300,13 @@
       "hist": {
         "apy": [
           8.58093,
-          8.58093
+          8.58093,
+          8.57686
         ],
         "tvl": [
           7167229,
-          7167229
+          7167229,
+          7167416
         ]
       }
     },
@@ -314,9 +326,11 @@
       "hist": {
         "apy": [
           8.47317,
+          8.47317,
           8.47317
         ],
         "tvl": [
+          2698618,
           2698618,
           2698618
         ]
@@ -326,11 +340,11 @@
       "id": "437a4c66-b5a7-416b-853a-565433679627",
       "project": "zircuit-finance",
       "symbol": "ZVUSDC",
-      "tvl": 1215520,
-      "apy": 8.24784,
-      "apyBase": 8.24784,
+      "tvl": 1215676,
+      "apy": 7.91499,
+      "apyBase": 7.91499,
       "apyReward": null,
-      "apyPct1D": 3.7239,
+      "apyPct1D": -1.07728,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -338,11 +352,13 @@
       "hist": {
         "apy": [
           8.24784,
-          8.24784
+          8.24784,
+          7.91499
         ],
         "tvl": [
           1215520,
-          1215520
+          1215520,
+          1215676
         ]
       }
     },
@@ -350,11 +366,11 @@
       "id": "a7e28f73-d613-4ddf-ab90-756018fdf299",
       "project": "superform",
       "symbol": "SUPERUSDC",
-      "tvl": 989584,
-      "apy": 7.93989,
-      "apyBase": 4.65354,
-      "apyReward": 3.28636,
-      "apyPct1D": 0.59392,
+      "tvl": 989537,
+      "apy": 7.86929,
+      "apyBase": 4.66928,
+      "apyReward": 3.20001,
+      "apyPct1D": 0.52332,
       "underlyingTokens": [
         "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       ],
@@ -362,11 +378,13 @@
       "hist": {
         "apy": [
           7.93989,
-          7.93989
+          7.93989,
+          7.86929
         ],
         "tvl": [
           989584,
-          989584
+          989584,
+          989537
         ]
       }
     },
@@ -374,11 +392,11 @@
       "id": "5f406764-32fd-44bf-aa2a-0114d6c4c0ec",
       "project": "morpho-blue",
       "symbol": "CSRWAUSDC",
-      "tvl": 1041227,
-      "apy": 7.43019,
-      "apyBase": 4.93019,
+      "tvl": 1039046,
+      "apy": 7.42981,
+      "apyBase": 4.92981,
       "apyReward": 2.5,
-      "apyPct1D": 0.26799,
+      "apyPct1D": 0.1648,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -456,7 +474,8 @@
           7.42649,
           7.42649,
           7.43019,
-          7.43019
+          7.43019,
+          7.42981
         ],
         "tvl": [
           885829,
@@ -530,7 +549,8 @@
           971390,
           971390,
           1041227,
-          1041227
+          1041227,
+          1039046
         ]
       }
     },
@@ -538,11 +558,11 @@
       "id": "d511efb8-f61b-43ce-bb1e-dffc6a57727f",
       "project": "gains-network",
       "symbol": "USDC",
-      "tvl": 520881,
-      "apy": 7.19836,
-      "apyBase": 7.19836,
+      "tvl": 520874,
+      "apy": 7.18931,
+      "apyBase": 7.18931,
       "apyReward": null,
-      "apyPct1D": -2.71017,
+      "apyPct1D": -2.68407,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -550,11 +570,13 @@
       "hist": {
         "apy": [
           7.19836,
-          7.19836
+          7.19836,
+          7.18931
         ],
         "tvl": [
           520881,
-          520881
+          520881,
+          520874
         ]
       }
     },
@@ -574,35 +596,13 @@
       "hist": {
         "apy": [
           6.54,
+          6.54,
           6.54
         ],
         "tvl": [
           103793747,
+          103793747,
           103793747
-        ]
-      }
-    },
-    {
-      "id": "d9eab20a-2251-4186-a2bb-f1adb8258538",
-      "project": "yieldseeker",
-      "symbol": "USDC",
-      "tvl": 625895,
-      "apy": 6.34231,
-      "apyBase": 6.34231,
-      "apyReward": null,
-      "apyPct1D": 0.07962,
-      "underlyingTokens": [
-        "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
-      ],
-      "logo": "https://coin-images.coingecko.com/coins/images/6319/small/USDC.png?1769615602",
-      "hist": {
-        "apy": [
-          6.34231,
-          6.34231
-        ],
-        "tvl": [
-          625895,
-          625895
         ]
       }
     },
@@ -610,11 +610,11 @@
       "id": "cca340f1-03e7-5097-8d7c-f07def190cc2",
       "project": "morpho-blue",
       "symbol": "K3USDC",
-      "tvl": 2033346,
-      "apy": 6.30958,
-      "apyBase": 6.30958,
+      "tvl": 2033347,
+      "apy": 6.41599,
+      "apyBase": 6.41599,
       "apyReward": 0,
-      "apyPct1D": -0.48907,
+      "apyPct1D": -0.24399,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -622,11 +622,39 @@
       "hist": {
         "apy": [
           6.30958,
-          6.30958
+          6.30958,
+          6.41599
         ],
         "tvl": [
           2033346,
-          2033346
+          2033346,
+          2033347
+        ]
+      }
+    },
+    {
+      "id": "d9eab20a-2251-4186-a2bb-f1adb8258538",
+      "project": "yieldseeker",
+      "symbol": "USDC",
+      "tvl": 625899,
+      "apy": 6.34231,
+      "apyBase": 6.34231,
+      "apyReward": null,
+      "apyPct1D": 0.07987,
+      "underlyingTokens": [
+        "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      ],
+      "logo": "https://coin-images.coingecko.com/coins/images/6319/small/USDC.png?1769615602",
+      "hist": {
+        "apy": [
+          6.34231,
+          6.34231,
+          6.34231
+        ],
+        "tvl": [
+          625895,
+          625895,
+          625899
         ]
       }
     },
@@ -634,11 +662,11 @@
       "id": "097b18e2-9232-4c44-bd2e-502de4ba889e",
       "project": "morpho-blue",
       "symbol": "CSCBUSDC",
-      "tvl": 30169711,
-      "apy": 6.00209,
-      "apyBase": 5.05744,
-      "apyReward": 0.94465,
-      "apyPct1D": -0.03948,
+      "tvl": 30163435,
+      "apy": 6.0022,
+      "apyBase": 5.04497,
+      "apyReward": 0.95723,
+      "apyPct1D": -0.03096,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -646,11 +674,13 @@
       "hist": {
         "apy": [
           6.00209,
-          6.00209
+          6.00209,
+          6.0022
         ],
         "tvl": [
           30169711,
-          30169711
+          30169711,
+          30163435
         ]
       }
     },
@@ -670,9 +700,11 @@
       "hist": {
         "apy": [
           5.76922,
+          5.76922,
           5.76922
         ],
         "tvl": [
+          619193,
           619193,
           619193
         ]
@@ -682,11 +714,11 @@
       "id": "c043062f-fcd6-47aa-b063-70691dc25c1c",
       "project": "gauntlet",
       "symbol": "GTUSDA",
-      "tvl": 34617049,
-      "apy": 5.32461,
-      "apyBase": 5.32461,
+      "tvl": 34628348,
+      "apy": 5.28205,
+      "apyBase": 5.28205,
       "apyReward": null,
-      "apyPct1D": 0.03283,
+      "apyPct1D": -0.01309,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -694,11 +726,13 @@
       "hist": {
         "apy": [
           5.32461,
-          5.32461
+          5.32461,
+          5.28205
         ],
         "tvl": [
           34617049,
-          34617049
+          34617049,
+          34628348
         ]
       }
     },
@@ -706,11 +740,11 @@
       "id": "85934f95-196b-48d8-bba5-1761b4627505",
       "project": "arcadia-v2",
       "symbol": "USDC",
-      "tvl": 598789,
-      "apy": 5.16716,
-      "apyBase": 5.16716,
+      "tvl": 598782,
+      "apy": 5.16722,
+      "apyBase": 5.16722,
       "apyReward": null,
-      "apyPct1D": 0.02152,
+      "apyPct1D": 0.02163,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -718,35 +752,13 @@
       "hist": {
         "apy": [
           5.16716,
-          5.16716
+          5.16716,
+          5.16722
         ],
         "tvl": [
           598789,
-          598789
-        ]
-      }
-    },
-    {
-      "id": "bf346d43-ef94-4277-b159-ebadb93caef1",
-      "project": "morpho-blue",
-      "symbol": "BBQUSDC",
-      "tvl": 772868,
-      "apy": 5.06051,
-      "apyBase": 5.06051,
-      "apyReward": 0,
-      "apyPct1D": 0.09256,
-      "underlyingTokens": [
-        "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
-      ],
-      "logo": "https://coin-images.coingecko.com/coins/images/102179956/large/false.png?1793467958",
-      "hist": {
-        "apy": [
-          5.06051,
-          5.06051
-        ],
-        "tvl": [
-          772868,
-          772868
+          598789,
+          598782
         ]
       }
     },
@@ -754,11 +766,11 @@
       "id": "92a97f48-005e-4819-a838-f442ea92c401",
       "project": "morpho-blue",
       "symbol": "GTUSDCF",
-      "tvl": 4095157,
-      "apy": 5.04983,
-      "apyBase": 5.04983,
+      "tvl": 4097518,
+      "apy": 5.05311,
+      "apyBase": 5.05311,
       "apyReward": 0,
-      "apyPct1D": 0.02889,
+      "apyPct1D": 0.08432,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -766,11 +778,39 @@
       "hist": {
         "apy": [
           5.04983,
-          5.04983
+          5.04983,
+          5.05311
         ],
         "tvl": [
           4095157,
-          4095157
+          4095157,
+          4097518
+        ]
+      }
+    },
+    {
+      "id": "bf346d43-ef94-4277-b159-ebadb93caef1",
+      "project": "morpho-blue",
+      "symbol": "BBQUSDC",
+      "tvl": 772864,
+      "apy": 5.00547,
+      "apyBase": 5.00547,
+      "apyReward": 0,
+      "apyPct1D": 0.06144,
+      "underlyingTokens": [
+        "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      ],
+      "logo": "https://coin-images.coingecko.com/coins/images/102179956/large/false.png?1793467958",
+      "hist": {
+        "apy": [
+          5.06051,
+          5.06051,
+          5.00547
+        ],
+        "tvl": [
+          772868,
+          772868,
+          772864
         ]
       }
     },
@@ -778,11 +818,11 @@
       "id": "ea721c71-9a61-481d-aa52-b0198f325c66",
       "project": "yearn-finance",
       "symbol": "USDC",
-      "tvl": 1973556,
-      "apy": 4.96757,
-      "apyBase": 4.96757,
+      "tvl": 1973655,
+      "apy": 4.96491,
+      "apyBase": 4.96491,
       "apyReward": null,
-      "apyPct1D": -0.0391,
+      "apyPct1D": -0.04087,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -790,11 +830,13 @@
       "hist": {
         "apy": [
           4.96757,
-          4.96757
+          4.96757,
+          4.96491
         ],
         "tvl": [
           1973556,
-          1973556
+          1973556,
+          1973655
         ]
       }
     },
@@ -802,11 +844,11 @@
       "id": "8276be38-acc6-4005-ab0d-62680f49f4df",
       "project": "morpho-blue",
       "symbol": "SIRLOINUSDC",
-      "tvl": 383524292,
-      "apy": 4.89571,
-      "apyBase": 3.04201,
-      "apyReward": 1.8537,
-      "apyPct1D": 0.05095,
+      "tvl": 383507069,
+      "apy": 4.89691,
+      "apyBase": 3.04324,
+      "apyReward": 1.85367,
+      "apyPct1D": 0.06116,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -814,11 +856,13 @@
       "hist": {
         "apy": [
           4.89571,
-          4.89571
+          4.89571,
+          4.89691
         ],
         "tvl": [
           383524292,
-          383524292
+          383524292,
+          383507069
         ]
       }
     },
@@ -826,11 +870,11 @@
       "id": "832c94db-4948-4f14-aa65-af6e737d984e",
       "project": "morpho-blue",
       "symbol": "BBQUSDC",
-      "tvl": 10936326,
-      "apy": 4.82706,
-      "apyBase": 4.82706,
+      "tvl": 10936256,
+      "apy": 4.83007,
+      "apyBase": 4.83007,
       "apyReward": 0,
-      "apyPct1D": 0.11939,
+      "apyPct1D": 0.15379,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -838,11 +882,13 @@
       "hist": {
         "apy": [
           4.82706,
-          4.82706
+          4.82706,
+          4.83007
         ],
         "tvl": [
           10936326,
-          10936326
+          10936326,
+          10936256
         ]
       }
     },
@@ -850,7 +896,7 @@
       "id": "2d3b68a8-33d3-47e0-a4c0-0bafef4b01d5",
       "project": "morpho-blue",
       "symbol": "USDE",
-      "tvl": 162723601,
+      "tvl": 162712976,
       "apy": 4.75,
       "apyBase": 0,
       "apyReward": 4.75,
@@ -862,11 +908,13 @@
       "hist": {
         "apy": [
           4.75,
+          4.75,
           4.75
         ],
         "tvl": [
           162723601,
-          162723601
+          162723601,
+          162712976
         ]
       }
     },
@@ -874,11 +922,11 @@
       "id": "2f06a0b0-2886-46f3-8a42-9681cd6a4f12",
       "project": "harvest-finance",
       "symbol": "USDC",
-      "tvl": 707534,
+      "tvl": 707548,
       "apy": 4.67,
       "apyBase": 4.67,
       "apyReward": null,
-      "apyPct1D": 0.04,
+      "apyPct1D": 0.05,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -886,11 +934,13 @@
       "hist": {
         "apy": [
           4.67,
+          4.67,
           4.67
         ],
         "tvl": [
           707534,
-          707534
+          707534,
+          707548
         ]
       }
     },
@@ -898,7 +948,7 @@
       "id": "82469f6f-951d-4578-b47e-fb4df326f059",
       "project": "centrifuge-protocol",
       "symbol": "USDC",
-      "tvl": 22856773,
+      "tvl": 22856887,
       "apy": 4.66762,
       "apyBase": 4.66762,
       "apyReward": null,
@@ -910,11 +960,13 @@
       "hist": {
         "apy": [
           4.66762,
+          4.66762,
           4.66762
         ],
         "tvl": [
           22856773,
-          22856773
+          22856773,
+          22856887
         ]
       }
     },
@@ -922,11 +974,11 @@
       "id": "7372edda-f07f-4598-83e5-4edec48c4039",
       "project": "fluid-lending",
       "symbol": "USDC",
-      "tvl": 6233071,
+      "tvl": 6233637,
       "apy": 4.56,
       "apyBase": 4.56,
       "apyReward": null,
-      "apyPct1D": -0.02,
+      "apyPct1D": 0.06,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -934,11 +986,13 @@
       "hist": {
         "apy": [
           4.56,
+          4.56,
           4.56
         ],
         "tvl": [
           6233071,
-          6233071
+          6233071,
+          6233637
         ]
       }
     },
@@ -947,10 +1001,10 @@
       "project": "ipor-fusion",
       "symbol": "USDC",
       "tvl": 666153,
-      "apy": 4.54876,
-      "apyBase": 4.54876,
+      "apy": 4.54115,
+      "apyBase": 4.54115,
       "apyReward": 0,
-      "apyPct1D": 0.0464,
+      "apyPct1D": 0.02889,
       "underlyingTokens": [
         "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       ],
@@ -958,35 +1012,13 @@
       "hist": {
         "apy": [
           4.54876,
-          4.54876
+          4.54876,
+          4.54115
         ],
         "tvl": [
           666153,
+          666153,
           666153
-        ]
-      }
-    },
-    {
-      "id": "27de63d4-e52c-414f-a0e9-fbba61216398",
-      "project": "harvest-finance",
-      "symbol": "USDC",
-      "tvl": 666086,
-      "apy": 4.52,
-      "apyBase": 4.52,
-      "apyReward": null,
-      "apyPct1D": 0.04,
-      "underlyingTokens": [
-        "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
-      ],
-      "logo": "https://coin-images.coingecko.com/coins/images/6319/small/USDC.png?1769615602",
-      "hist": {
-        "apy": [
-          4.52,
-          4.52
-        ],
-        "tvl": [
-          666086,
-          666086
         ]
       }
     },
@@ -994,11 +1026,11 @@
       "id": "38f24550-a071-447c-8083-d376edaba156",
       "project": "yearn-finance",
       "symbol": "USDC",
-      "tvl": 738053,
-      "apy": 4.51944,
-      "apyBase": 4.51944,
+      "tvl": 738090,
+      "apy": 4.5244,
+      "apyBase": 4.5244,
       "apyReward": null,
-      "apyPct1D": -0.02549,
+      "apyPct1D": -0.01553,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1006,11 +1038,13 @@
       "hist": {
         "apy": [
           4.51944,
-          4.51944
+          4.51944,
+          4.5244
         ],
         "tvl": [
           738053,
-          738053
+          738053,
+          738090
         ]
       }
     },
@@ -1018,11 +1052,11 @@
       "id": "a23fd6f5-fd53-4934-830f-2ea789148cdd",
       "project": "yo-protocol",
       "symbol": "USDC",
-      "tvl": 1362789,
-      "apy": 4.5066,
-      "apyBase": 4.5066,
+      "tvl": 1362777,
+      "apy": 4.5226,
+      "apyBase": 4.5226,
       "apyReward": null,
-      "apyPct1D": 0.4264,
+      "apyPct1D": 0.4568,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1100,7 +1134,8 @@
           4.338,
           4.338,
           4.5066,
-          4.5066
+          4.5066,
+          4.5226
         ],
         "tvl": [
           1362585,
@@ -1174,7 +1209,34 @@
           1362686,
           1362686,
           1362789,
-          1362789
+          1362789,
+          1362777
+        ]
+      }
+    },
+    {
+      "id": "27de63d4-e52c-414f-a0e9-fbba61216398",
+      "project": "harvest-finance",
+      "symbol": "USDC",
+      "tvl": 666086,
+      "apy": 4.52,
+      "apyBase": 4.52,
+      "apyReward": null,
+      "apyPct1D": 0.05,
+      "underlyingTokens": [
+        "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      ],
+      "logo": "https://coin-images.coingecko.com/coins/images/6319/small/USDC.png?1769615602",
+      "hist": {
+        "apy": [
+          4.52,
+          4.52,
+          4.52
+        ],
+        "tvl": [
+          666086,
+          666086,
+          666086
         ]
       }
     },
@@ -1182,11 +1244,11 @@
       "id": "fd57ccf3-c573-57a3-9947-bdc05c4d3d1d",
       "project": "aave-v4",
       "symbol": "USDC",
-      "tvl": 2711166,
-      "apy": 4.44903,
+      "tvl": 2711206,
+      "apy": 4.44797,
       "apyBase": 2.38663,
-      "apyReward": 2.0624,
-      "apyPct1D": -0.00192,
+      "apyReward": 2.06133,
+      "apyPct1D": -0.00115,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1194,11 +1256,13 @@
       "hist": {
         "apy": [
           4.44903,
-          4.44903
+          4.44903,
+          4.44797
         ],
         "tvl": [
           2711166,
-          2711166
+          2711166,
+          2711206
         ]
       }
     },
@@ -1207,10 +1271,10 @@
       "project": "beefy",
       "symbol": "USDC",
       "tvl": 1193564,
-      "apy": 4.41493,
+      "apy": 4.41694,
       "apyBase": null,
       "apyReward": null,
-      "apyPct1D": 0.06828,
+      "apyPct1D": 0.07659,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1218,9 +1282,11 @@
       "hist": {
         "apy": [
           4.41493,
-          4.41493
+          4.41493,
+          4.41694
         ],
         "tvl": [
+          1193564,
           1193564,
           1193564
         ]
@@ -1230,11 +1296,11 @@
       "id": "c6334278-9f01-5ea7-acb6-a36117c23479",
       "project": "morpho-blue",
       "symbol": "ARMUSDCS",
-      "tvl": 500966,
-      "apy": 4.30161,
-      "apyBase": 4.30161,
+      "tvl": 500963,
+      "apy": 4.30399,
+      "apyBase": 4.30399,
       "apyReward": 0,
-      "apyPct1D": 0.05313,
+      "apyPct1D": 0.07937,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1242,11 +1308,13 @@
       "hist": {
         "apy": [
           4.30161,
-          4.30161
+          4.30161,
+          4.30399
         ],
         "tvl": [
           500966,
-          500966
+          500966,
+          500963
         ]
       }
     },
@@ -1254,7 +1322,7 @@
       "id": "1994cc35-a2b9-434e-b197-df6742fb5d81",
       "project": "yo-protocol",
       "symbol": "USDC",
-      "tvl": 3337248,
+      "tvl": 3337215,
       "apy": 4.159,
       "apyBase": 4.159,
       "apyReward": null,
@@ -1266,11 +1334,13 @@
       "hist": {
         "apy": [
           4.159,
+          4.159,
           4.159
         ],
         "tvl": [
           3337248,
-          3337248
+          3337248,
+          3337215
         ]
       }
     },
@@ -1278,11 +1348,11 @@
       "id": "e0672197-9f3e-4414-bca5-e6b4c90aa469",
       "project": "morpho-blue",
       "symbol": "GTUSDCP",
-      "tvl": 298496433,
-      "apy": 4.12708,
-      "apyBase": 4.12708,
+      "tvl": 298492548,
+      "apy": 4.13019,
+      "apyBase": 4.13019,
       "apyReward": 0,
-      "apyPct1D": 0.08965,
+      "apyPct1D": 0.1089,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1290,11 +1360,13 @@
       "hist": {
         "apy": [
           4.12708,
-          4.12708
+          4.12708,
+          4.13019
         ],
         "tvl": [
           298496433,
-          298496433
+          298496433,
+          298492548
         ]
       }
     },
@@ -1302,11 +1374,11 @@
       "id": "0a2b0036-c8a3-5654-92d0-95f04abc1591",
       "project": "morpho-blue",
       "symbol": "OGUSDCB",
-      "tvl": 40097946,
-      "apy": 4.12603,
-      "apyBase": 4.12603,
+      "tvl": 40097732,
+      "apy": 4.12846,
+      "apyBase": 4.12846,
       "apyReward": 0,
-      "apyPct1D": 0.06502,
+      "apyPct1D": 0.08997,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1314,11 +1386,13 @@
       "hist": {
         "apy": [
           4.12603,
-          4.12603
+          4.12603,
+          4.12846
         ],
         "tvl": [
           40097946,
-          40097946
+          40097946,
+          40097732
         ]
       }
     },
@@ -1326,11 +1400,11 @@
       "id": "df7ccfd1-2642-4d79-851a-a5b07d9b8a97",
       "project": "morpho-blue",
       "symbol": "GTUSDCP",
-      "tvl": 206383740,
-      "apy": 4.12408,
-      "apyBase": 4.12408,
+      "tvl": 206526077,
+      "apy": 4.12669,
+      "apyBase": 4.12669,
       "apyReward": 0,
-      "apyPct1D": 0.06442,
+      "apyPct1D": 0.08969,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1338,11 +1412,13 @@
       "hist": {
         "apy": [
           4.12408,
-          4.12408
+          4.12408,
+          4.12669
         ],
         "tvl": [
           206383740,
-          206383740
+          206383740,
+          206526077
         ]
       }
     },
@@ -1350,11 +1426,11 @@
       "id": "ba68527f-8ec2-4c55-827a-8f4673ae047c",
       "project": "morpho-blue",
       "symbol": "STEAKUSDC",
-      "tvl": 205474795,
-      "apy": 4.12332,
-      "apyBase": 4.12332,
+      "tvl": 205472630,
+      "apy": 4.12601,
+      "apyBase": 4.12601,
       "apyReward": 0,
-      "apyPct1D": 0.06397,
+      "apyPct1D": 0.08956,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1362,11 +1438,13 @@
       "hist": {
         "apy": [
           4.12332,
-          4.12332
+          4.12332,
+          4.12601
         ],
         "tvl": [
           205474795,
-          205474795
+          205474795,
+          205472630
         ]
       }
     },
@@ -1374,11 +1452,11 @@
       "id": "10fadc11-509a-513e-834c-138f893e7f83",
       "project": "morpho-blue",
       "symbol": "SOUSDC",
-      "tvl": 3287086,
-      "apy": 4.12321,
-      "apyBase": 4.12321,
+      "tvl": 3286777,
+      "apy": 4.12591,
+      "apyBase": 4.12591,
       "apyReward": 0,
-      "apyPct1D": 0.064,
+      "apyPct1D": 0.08951,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1386,11 +1464,13 @@
       "hist": {
         "apy": [
           4.12321,
-          4.12321
+          4.12321,
+          4.12591
         ],
         "tvl": [
           3287086,
-          3287086
+          3287086,
+          3286777
         ]
       }
     },
@@ -1398,11 +1478,11 @@
       "id": "96ef2230-b5fc-47d7-bbb3-847816e1c15b",
       "project": "morpho-blue",
       "symbol": "GUSDCQ",
-      "tvl": 2046119,
-      "apy": 4.10254,
-      "apyBase": 4.10254,
+      "tvl": 2046108,
+      "apy": 4.10491,
+      "apyBase": 4.10491,
       "apyReward": 0,
-      "apyPct1D": 0.02765,
+      "apyPct1D": 0.05922,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1410,11 +1490,13 @@
       "hist": {
         "apy": [
           4.10254,
-          4.10254
+          4.10254,
+          4.10491
         ],
         "tvl": [
           2046119,
-          2046119
+          2046119,
+          2046108
         ]
       }
     },
@@ -1422,11 +1504,11 @@
       "id": "4aa0a5d8-860a-4ca2-af92-69c99c6d98f2",
       "project": "yearn-finance",
       "symbol": "USDC",
-      "tvl": 1160144,
-      "apy": 4.0238,
-      "apyBase": 4.0238,
+      "tvl": 1160363,
+      "apy": 4.02378,
+      "apyBase": 4.02378,
       "apyReward": null,
-      "apyPct1D": -0.03658,
+      "apyPct1D": -0.03142,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1434,35 +1516,13 @@
       "hist": {
         "apy": [
           4.0238,
-          4.0238
+          4.0238,
+          4.02378
         ],
         "tvl": [
           1160144,
-          1160144
-        ]
-      }
-    },
-    {
-      "id": "d6037d12-ff22-417b-bdd3-e8954bf27e83",
-      "project": "spectra-metavaults",
-      "symbol": "USDC",
-      "tvl": 3053578,
-      "apy": 3.99322,
-      "apyBase": 3.99322,
-      "apyReward": 0,
-      "apyPct1D": 0,
-      "underlyingTokens": [
-        "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-      ],
-      "logo": "https://coin-images.coingecko.com/coins/images/6319/small/USDC.png?1769615602",
-      "hist": {
-        "apy": [
-          3.99322,
-          3.99322
-        ],
-        "tvl": [
-          3053578,
-          3053578
+          1160144,
+          1160363
         ]
       }
     },
@@ -1470,7 +1530,7 @@
       "id": "a71321b4-7873-4472-8146-13a426d51422",
       "project": "gami-labs",
       "symbol": "USDC",
-      "tvl": 3053578,
+      "tvl": 3053593,
       "apy": 3.99322,
       "apyBase": 3.99322,
       "apyReward": 0,
@@ -1482,11 +1542,39 @@
       "hist": {
         "apy": [
           3.99322,
+          3.99322,
           3.99322
         ],
         "tvl": [
           3053578,
-          3053578
+          3053578,
+          3053593
+        ]
+      }
+    },
+    {
+      "id": "d6037d12-ff22-417b-bdd3-e8954bf27e83",
+      "project": "spectra-metavaults",
+      "symbol": "USDC",
+      "tvl": 3053593,
+      "apy": 3.99322,
+      "apyBase": 3.99322,
+      "apyReward": 0,
+      "apyPct1D": 0,
+      "underlyingTokens": [
+        "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+      ],
+      "logo": "https://coin-images.coingecko.com/coins/images/6319/small/USDC.png?1769615602",
+      "hist": {
+        "apy": [
+          3.99322,
+          3.99322,
+          3.99322
+        ],
+        "tvl": [
+          3053578,
+          3053578,
+          3053593
         ]
       }
     },
@@ -1494,11 +1582,11 @@
       "id": "7820bd3c-461a-4811-9f0b-1d39c1503c3f",
       "project": "morpho-blue",
       "symbol": "STEAKUSDC",
-      "tvl": 6090932,
-      "apy": 3.92808,
-      "apyBase": 3.92808,
+      "tvl": 6090988,
+      "apy": 3.92983,
+      "apyBase": 3.92983,
       "apyReward": 0,
-      "apyPct1D": 0.06492,
+      "apyPct1D": 0.08621,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1506,11 +1594,13 @@
       "hist": {
         "apy": [
           3.92808,
-          3.92808
+          3.92808,
+          3.92983
         ],
         "tvl": [
           6090932,
-          6090932
+          6090932,
+          6090988
         ]
       }
     },
@@ -1518,11 +1608,11 @@
       "id": "15a4bbe2-d1fa-4dce-a780-27faeb859bd7",
       "project": "morpho-blue",
       "symbol": "ARCHGV1USDC",
-      "tvl": 976716,
-      "apy": 3.92674,
-      "apyBase": 3.92674,
+      "tvl": 976710,
+      "apy": 3.92808,
+      "apyBase": 3.92808,
       "apyReward": 0,
-      "apyPct1D": 0.06609,
+      "apyPct1D": 0.08831,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1530,11 +1620,13 @@
       "hist": {
         "apy": [
           3.92674,
-          3.92674
+          3.92674,
+          3.92808
         ],
         "tvl": [
           976716,
-          976716
+          976716,
+          976710
         ]
       }
     },
@@ -1542,11 +1634,11 @@
       "id": "47548a32-63c2-4485-b348-eac2cc3a587f",
       "project": "morpho-blue",
       "symbol": "RE7USDC",
-      "tvl": 1254988,
-      "apy": 3.91309,
-      "apyBase": 3.91309,
+      "tvl": 1254982,
+      "apy": 3.91565,
+      "apyBase": 3.91565,
       "apyReward": 0,
-      "apyPct1D": 0.06069,
+      "apyPct1D": 0.08488,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1554,11 +1646,13 @@
       "hist": {
         "apy": [
           3.91309,
-          3.91309
+          3.91309,
+          3.91565
         ],
         "tvl": [
           1254988,
-          1254988
+          1254988,
+          1254982
         ]
       }
     },
@@ -1566,11 +1660,11 @@
       "id": "3c9e2fb0-6bf6-53aa-9ff6-d78ff4d044a1",
       "project": "morpho-blue",
       "symbol": "BITUSDCP",
-      "tvl": 2321059,
-      "apy": 3.90119,
-      "apyBase": 3.90119,
+      "tvl": 2321012,
+      "apy": 3.90235,
+      "apyBase": 3.90235,
       "apyReward": 0,
-      "apyPct1D": 0.0211,
+      "apyPct1D": 0.05109,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1578,11 +1672,13 @@
       "hist": {
         "apy": [
           3.90119,
-          3.90119
+          3.90119,
+          3.90235
         ],
         "tvl": [
           2321059,
-          2321059
+          2321059,
+          2321012
         ]
       }
     },
@@ -1590,7 +1686,7 @@
       "id": "aa2d08c0-0abd-4dcf-be93-ff8ca89d01cd",
       "project": "spark-savings",
       "symbol": "USDS",
-      "tvl": 12125327,
+      "tvl": 12124945,
       "apy": 3.8,
       "apyBase": 3.8,
       "apyReward": null,
@@ -1602,11 +1698,13 @@
       "hist": {
         "apy": [
           3.8,
+          3.8,
           3.8
         ],
         "tvl": [
           12125327,
-          12125327
+          12125327,
+          12124945
         ]
       }
     },
@@ -1614,11 +1712,11 @@
       "id": "65653183-7d69-408f-a76c-9dd2914f306f",
       "project": "morpho-blue",
       "symbol": "GTUSDCC",
-      "tvl": 1354678,
-      "apy": 3.75568,
-      "apyBase": 3.75568,
+      "tvl": 1354671,
+      "apy": 3.75781,
+      "apyBase": 3.75781,
       "apyReward": 0,
-      "apyPct1D": 0.04549,
+      "apyPct1D": 0.06735,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1626,35 +1724,13 @@
       "hist": {
         "apy": [
           3.75568,
-          3.75568
+          3.75568,
+          3.75781
         ],
         "tvl": [
           1354678,
-          1354678
-        ]
-      }
-    },
-    {
-      "id": "c1949c46-0c01-445f-8017-b3192d9913bc",
-      "project": "morpho-blue",
-      "symbol": "PUSDC",
-      "tvl": 1342105,
-      "apy": 3.70589,
-      "apyBase": 3.70589,
-      "apyReward": 0,
-      "apyPct1D": 0.05785,
-      "underlyingTokens": [
-        "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
-      ],
-      "logo": null,
-      "hist": {
-        "apy": [
-          3.70589,
-          3.70589
-        ],
-        "tvl": [
-          1342105,
-          1342105
+          1354678,
+          1354671
         ]
       }
     },
@@ -1662,11 +1738,11 @@
       "id": "a5fab52f-73fa-4f44-9c09-9af1eb20996c",
       "project": "morpho-blue",
       "symbol": "SPARKUSDC",
-      "tvl": 3284787,
-      "apy": 3.7055,
-      "apyBase": 3.7055,
+      "tvl": 3284749,
+      "apy": 3.70808,
+      "apyBase": 3.70808,
       "apyReward": 0,
-      "apyPct1D": 0.05731,
+      "apyPct1D": 0.07987,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1674,11 +1750,39 @@
       "hist": {
         "apy": [
           3.7055,
-          3.7055
+          3.7055,
+          3.70808
         ],
         "tvl": [
           3284787,
-          3284787
+          3284787,
+          3284749
+        ]
+      }
+    },
+    {
+      "id": "c1949c46-0c01-445f-8017-b3192d9913bc",
+      "project": "morpho-blue",
+      "symbol": "PUSDC",
+      "tvl": 1342097,
+      "apy": 3.70798,
+      "apyBase": 3.70798,
+      "apyReward": 0,
+      "apyPct1D": 0.09698,
+      "underlyingTokens": [
+        "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      ],
+      "logo": null,
+      "hist": {
+        "apy": [
+          3.70589,
+          3.70589,
+          3.70798
+        ],
+        "tvl": [
+          1342105,
+          1342105,
+          1342097
         ]
       }
     },
@@ -1686,11 +1790,11 @@
       "id": "b39b492a-0a64-4926-8598-d5acf05d62b5",
       "project": "morpho-blue",
       "symbol": "MWUSDC",
-      "tvl": 2185819,
-      "apy": 3.6763,
-      "apyBase": 3.56844,
-      "apyReward": 0.10786,
-      "apyPct1D": -0.00953,
+      "tvl": 2184263,
+      "apy": 3.67875,
+      "apyBase": 3.57091,
+      "apyReward": 0.10784,
+      "apyPct1D": 0.02215,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1698,11 +1802,13 @@
       "hist": {
         "apy": [
           3.6763,
-          3.6763
+          3.6763,
+          3.67875
         ],
         "tvl": [
           2185819,
-          2185819
+          2185819,
+          2184263
         ]
       }
     },
@@ -1722,9 +1828,11 @@
       "hist": {
         "apy": [
           3.66173,
+          3.66173,
           3.66173
         ],
         "tvl": [
+          2395266,
           2395266,
           2395266
         ]
@@ -1734,11 +1842,11 @@
       "id": "7e0661bf-8cf3-45e6-9424-31916d4c7b84",
       "project": "aave-v3",
       "symbol": "USDC",
-      "tvl": 30082177,
-      "apy": 3.23778,
-      "apyBase": 3.23778,
+      "tvl": 30039742,
+      "apy": 3.23959,
+      "apyBase": 3.23959,
       "apyReward": null,
-      "apyPct1D": -0.009,
+      "apyPct1D": -0.00815,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1746,11 +1854,13 @@
       "hist": {
         "apy": [
           3.23778,
-          3.23778
+          3.23778,
+          3.23959
         ],
         "tvl": [
           30082177,
-          30082177
+          30082177,
+          30039742
         ]
       }
     },
@@ -1758,7 +1868,7 @@
       "id": "3e7c5e93-b741-573d-b699-22d823038e61",
       "project": "centrifuge-protocol",
       "symbol": "USDC",
-      "tvl": 3535075,
+      "tvl": 3535093,
       "apy": 3.19864,
       "apyBase": 3.19864,
       "apyReward": null,
@@ -1770,11 +1880,13 @@
       "hist": {
         "apy": [
           3.19864,
+          3.19864,
           3.19864
         ],
         "tvl": [
           3535075,
-          3535075
+          3535075,
+          3535093
         ]
       }
     },
@@ -1782,11 +1894,11 @@
       "id": "81ae8812-f04f-4f6e-9d71-ee5778f3a178",
       "project": "morpho-blue",
       "symbol": "STEAKUSDC",
-      "tvl": 91182562,
-      "apy": 3.08001,
-      "apyBase": 3.08001,
+      "tvl": 91180622,
+      "apy": 3.08232,
+      "apyBase": 3.08232,
       "apyReward": 0,
-      "apyPct1D": 0.04815,
+      "apyPct1D": 0.06711,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -1794,11 +1906,13 @@
       "hist": {
         "apy": [
           3.08001,
-          3.08001
+          3.08001,
+          3.08232
         ],
         "tvl": [
           91182562,
-          91182562
+          91182562,
+          91180622
         ]
       }
     },
@@ -1806,7 +1920,7 @@
       "id": "5c0269ab-23f6-569a-bbb8-139582710c62",
       "project": "spiko",
       "symbol": "EURSAFO",
-      "tvl": 18786736,
+      "tvl": 18786574,
       "apy": 2.88948,
       "apyBase": 2.88948,
       "apyReward": null,
@@ -1818,11 +1932,13 @@
       "hist": {
         "apy": [
           2.88948,
+          2.88948,
           2.88948
         ],
         "tvl": [
           18786736,
-          18786736
+          18786736,
+          18786574
         ]
       }
     },
@@ -1830,11 +1946,11 @@
       "id": "0c8567f8-ba5b-41ad-80de-00a71895eb19",
       "project": "compound-v3",
       "symbol": "USDC",
-      "tvl": 1827943,
-      "apy": 2.34478,
-      "apyBase": 2.34478,
+      "tvl": 1828461,
+      "apy": 2.3444,
+      "apyBase": 2.3444,
       "apyReward": 0,
-      "apyPct1D": -0.01782,
+      "apyPct1D": -0.0182,
       "underlyingTokens": [
         "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       ],
@@ -1842,11 +1958,13 @@
       "hist": {
         "apy": [
           2.34478,
-          2.34478
+          2.34478,
+          2.3444
         ],
         "tvl": [
           1827943,
-          1827943
+          1827943,
+          1828461
         ]
       }
     },
@@ -1854,7 +1972,7 @@
       "id": "18e2bbf0-f05f-4802-8e1e-d0ec4ab9a4d0",
       "project": "fluid-lending",
       "symbol": "EURC",
-      "tvl": 1052350,
+      "tvl": 1052469,
       "apy": 1.37,
       "apyBase": 1.37,
       "apyReward": null,
@@ -1866,11 +1984,13 @@
       "hist": {
         "apy": [
           1.37,
+          1.37,
           1.37
         ],
         "tvl": [
           1052350,
-          1052350
+          1052350,
+          1052469
         ]
       }
     },
@@ -1878,11 +1998,11 @@
       "id": "6652ed18-d327-46cd-9bac-08e0e14ea715",
       "project": "aave-v3",
       "symbol": "EURC",
-      "tvl": 6965941,
-      "apy": 1.32084,
-      "apyBase": 1.32084,
+      "tvl": 6953666,
+      "apy": 1.32659,
+      "apyBase": 1.32659,
       "apyReward": null,
-      "apyPct1D": 0.08822,
+      "apyPct1D": 0.08969,
       "underlyingTokens": [
         "0x60a3E35Cc302bFA44Cb288Bc5a4F316Fdb1adb42"
       ],
@@ -1890,11 +2010,13 @@
       "hist": {
         "apy": [
           1.32084,
-          1.32084
+          1.32084,
+          1.32659
         ],
         "tvl": [
           6965941,
-          6965941
+          6965941,
+          6953666
         ]
       }
     },
@@ -1902,11 +2024,11 @@
       "id": "c1aee434-6c8e-4958-a851-eda8ab8bb32d",
       "project": "morpho-blue",
       "symbol": "MWEURC",
-      "tvl": 725381,
-      "apy": 0.98616,
-      "apyBase": 0.882,
-      "apyReward": 0.10416,
-      "apyPct1D": -0.01338,
+      "tvl": 725462,
+      "apy": 0.98625,
+      "apyBase": 0.88205,
+      "apyReward": 0.1042,
+      "apyPct1D": -0.01383,
       "underlyingTokens": [
         "0x60a3E35Cc302bFA44Cb288Bc5a4F316Fdb1adb42"
       ],
@@ -1914,11 +2036,13 @@
       "hist": {
         "apy": [
           0.98616,
-          0.98616
+          0.98616,
+          0.98625
         ],
         "tvl": [
           725381,
-          725381
+          725381,
+          725462
         ]
       }
     },
@@ -1926,11 +2050,11 @@
       "id": "ae62a2de-6fe7-48cc-9e47-0dd2b28f665e",
       "project": "morpho-blue",
       "symbol": "GTEURCB",
-      "tvl": 757740,
-      "apy": 0.81956,
-      "apyBase": 0.81956,
+      "tvl": 757825,
+      "apy": 0.81936,
+      "apyBase": 0.81936,
       "apyReward": 0,
-      "apyPct1D": -0.01643,
+      "apyPct1D": -0.0167,
       "underlyingTokens": [
         "0x60a3E35Cc302bFA44Cb288Bc5a4F316Fdb1adb42"
       ],
@@ -1938,11 +2062,13 @@
       "hist": {
         "apy": [
           0.81956,
-          0.81956
+          0.81956,
+          0.81936
         ],
         "tvl": [
           757740,
-          757740
+          757740,
+          757825
         ]
       }
     },
@@ -1950,11 +2076,11 @@
       "id": "cd35c563-0b37-47f6-a522-c7e5240b3f65",
       "project": "morpho-blue",
       "symbol": "STEAKEURC",
-      "tvl": 1031814,
-      "apy": 0.75221,
-      "apyBase": 0.75221,
+      "tvl": 1031900,
+      "apy": 0.75134,
+      "apyBase": 0.75134,
       "apyReward": 0,
-      "apyPct1D": -0.02517,
+      "apyPct1D": -0.02536,
       "underlyingTokens": [
         "0x60a3E35Cc302bFA44Cb288Bc5a4F316Fdb1adb42"
       ],
@@ -1962,11 +2088,13 @@
       "hist": {
         "apy": [
           0.75221,
-          0.75221
+          0.75221,
+          0.75134
         ],
         "tvl": [
           1031814,
-          1031814
+          1031814,
+          1031900
         ]
       }
     },
@@ -1974,11 +2102,11 @@
       "id": "e76a40b2-30d5-4b9c-9cf3-41249eeeeb3a",
       "project": "morpho-blue",
       "symbol": "STEAKEURC",
-      "tvl": 2088163,
-      "apy": 0.72211,
-      "apyBase": 0.72211,
+      "tvl": 2088397,
+      "apy": 0.72076,
+      "apyBase": 0.72076,
       "apyReward": 0,
-      "apyPct1D": -0.0368,
+      "apyPct1D": -0.03635,
       "underlyingTokens": [
         "0x60a3E35Cc302bFA44Cb288Bc5a4F316Fdb1adb42"
       ],
@@ -1986,11 +2114,13 @@
       "hist": {
         "apy": [
           0.72211,
-          0.72211
+          0.72211,
+          0.72076
         ],
         "tvl": [
           2088163,
-          2088163
+          2088163,
+          2088397
         ]
       }
     },
@@ -1998,11 +2128,11 @@
       "id": "0dfc66d9-74eb-41be-a9d1-1d73f452934f",
       "project": "morpho-blue",
       "symbol": "STEAKXSGD",
-      "tvl": 1074744,
-      "apy": 0.40431,
-      "apyBase": 0.40431,
+      "tvl": 1075304,
+      "apy": 0.4043,
+      "apyBase": 0.4043,
       "apyReward": 0,
-      "apyPct1D": -0.00048,
+      "apyPct1D": -0.0005,
       "underlyingTokens": [
         "0x0A4C9cb2778aB3302996A34BeFCF9a8Bc288C33b"
       ],
@@ -2010,11 +2140,13 @@
       "hist": {
         "apy": [
           0.40431,
-          0.40431
+          0.40431,
+          0.4043
         ],
         "tvl": [
           1074744,
-          1074744
+          1074744,
+          1075304
         ]
       }
     },
@@ -2022,11 +2154,11 @@
       "id": "66471469-2dc4-4223-b867-ca780fe7457d",
       "project": "morpho-blue",
       "symbol": "MPUSDC",
-      "tvl": 616540,
-      "apy": 0.33793,
-      "apyBase": 0.33793,
+      "tvl": 616534,
+      "apy": 0.33754,
+      "apyBase": 0.33754,
       "apyReward": 0,
-      "apyPct1D": -0.11811,
+      "apyPct1D": -0.09365,
       "underlyingTokens": [
         "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       ],
@@ -2034,11 +2166,13 @@
       "hist": {
         "apy": [
           0.33793,
-          0.33793
+          0.33793,
+          0.33754
         ],
         "tvl": [
           616540,
-          616540
+          616540,
+          616534
         ]
       }
     },
@@ -2046,11 +2180,11 @@
       "id": "fad7bc2b-3ac7-5554-bfd1-52cb1b2d4bcb",
       "project": "morpho-blue",
       "symbol": "SAVUSD",
-      "tvl": 4860421,
-      "apy": 0.31326,
+      "tvl": 4865663,
+      "apy": 0.31361,
       "apyBase": 0,
-      "apyReward": 0.31326,
-      "apyPct1D": -0.00137,
+      "apyReward": 0.31361,
+      "apyPct1D": -0.00121,
       "underlyingTokens": [
         "0xa6EF20FE18CD529cA15A8a53A29D1832B1F848ff"
       ],
@@ -2058,11 +2192,13 @@
       "hist": {
         "apy": [
           0.31326,
-          0.31326
+          0.31326,
+          0.31361
         ],
         "tvl": [
           4860421,
-          4860421
+          4860421,
+          4865663
         ]
       }
     },
@@ -2070,11 +2206,11 @@
       "id": "1782df73-d5b3-539e-811c-f3164868f0be",
       "project": "uniswap-v3",
       "symbol": "USDC-RLUSD",
-      "tvl": 1999445,
-      "apy": 0.30629,
-      "apyBase": 0.30629,
+      "tvl": 1999383,
+      "apy": 0.29294,
+      "apyBase": 0.29294,
       "apyReward": null,
-      "apyPct1D": 0.03679,
+      "apyPct1D": 0.05209,
       "underlyingTokens": [
         "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
         "0x8d58c0c60b8d6b88fa98b291a646db34d0f98258"
@@ -2083,11 +2219,13 @@
       "hist": {
         "apy": [
           0.30629,
-          0.30629
+          0.30629,
+          0.29294
         ],
         "tvl": [
           1999445,
-          1999445
+          1999445,
+          1999383
         ]
       }
     },
@@ -2095,7 +2233,7 @@
       "id": "1382b89f-180f-40f6-9347-62e5ddc905b2",
       "project": "extra-finance-leverage-farming",
       "symbol": "USDC",
-      "tvl": 1079895,
+      "tvl": 1079879,
       "apy": 0.10271,
       "apyBase": 0.10271,
       "apyReward": null,
@@ -2107,11 +2245,13 @@
       "hist": {
         "apy": [
           0.10271,
+          0.10271,
           0.10271
         ],
         "tvl": [
           1079895,
-          1079895
+          1079895,
+          1079879
         ]
       }
     },
@@ -2119,11 +2259,11 @@
       "id": "eeabb1d0-4485-5d60-a639-e83526a780af",
       "project": "uniswap-v3",
       "symbol": "USDM-USDC",
-      "tvl": 648077,
-      "apy": 0.09303,
-      "apyBase": 0.09303,
+      "tvl": 647675,
+      "apy": 0.09235,
+      "apyBase": 0.09235,
       "apyReward": null,
-      "apyPct1D": -0.0198,
+      "apyPct1D": -0.01977,
       "underlyingTokens": [
         "0x30ca9d6be6a5e0a52aa74112e3508feaaba99596",
         "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
@@ -2132,11 +2272,13 @@
       "hist": {
         "apy": [
           0.09303,
-          0.09303
+          0.09303,
+          0.09235
         ],
         "tvl": [
           648077,
-          648077
+          648077,
+          647675
         ]
       }
     },
@@ -2144,11 +2286,11 @@
       "id": "cb799bf9-80c7-5e2a-a560-efb5756a82bd",
       "project": "uniswap-v4",
       "symbol": "USDC-OUSD",
-      "tvl": 6999787,
+      "tvl": 7001006,
       "apy": 0.0285,
       "apyBase": 0.0285,
       "apyReward": null,
-      "apyPct1D": -0.66397,
+      "apyPct1D": -0.66395,
       "underlyingTokens": [
         "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
         "0xb2000000000000000000002feb517dfec7415344"
@@ -2227,6 +2369,7 @@
           0.02851,
           0.02851,
           0.0285,
+          0.0285,
           0.0285
         ],
         "tvl": [
@@ -2301,7 +2444,8 @@
           6999045,
           6999045,
           6999787,
-          6999787
+          6999787,
+          7001006
         ]
       }
     },
@@ -2313,7 +2457,7 @@
       "apy": 0.00036,
       "apyBase": 0.00036,
       "apyReward": null,
-      "apyPct1D": -0.25452,
+      "apyPct1D": -0.2542,
       "underlyingTokens": [
         "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
         "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
@@ -2322,9 +2466,11 @@
       "hist": {
         "apy": [
           0.00036,
+          0.00036,
           0.00036
         ],
         "tvl": [
+          1001177,
           1001177,
           1001177
         ]
@@ -2334,7 +2480,7 @@
       "id": "c351a834-8b09-5b5a-b898-833a6c4bf7bc",
       "project": "morpho-blue",
       "symbol": "SUSN",
-      "tvl": 5201832,
+      "tvl": 5201265,
       "apy": 0,
       "apyBase": 0,
       "apyReward": null,
@@ -2346,11 +2492,13 @@
       "hist": {
         "apy": [
           0,
+          0,
           0
         ],
         "tvl": [
           5201832,
-          5201832
+          5201832,
+          5201265
         ]
       }
     },
@@ -2358,7 +2506,7 @@
       "id": "cdd1dd46-9c29-4c91-8f50-1edfdb583a2e",
       "project": "uniswap-v4",
       "symbol": "EUSD-USDC",
-      "tvl": 998703,
+      "tvl": 1000044,
       "apy": 0,
       "apyBase": 0,
       "apyReward": null,
@@ -2370,6 +2518,7 @@
       "logo": "https://coin-images.coingecko.com/coins/images/28445/large/0xa0d69e286b938e21cbf7e51d71f6a4c8918f482f.png?1696527441",
       "hist": {
         "apy": [
+          0,
           0,
           0,
           0,
@@ -2515,7 +2664,8 @@
           999794,
           999794,
           998703,
-          998703
+          998703,
+          1000044
         ]
       }
     },
@@ -2523,7 +2673,7 @@
       "id": "f7faf13e-dd81-4d03-84c7-dff25981774b",
       "project": "pancakeswap-amm-v3",
       "symbol": "USDC-APXUSD",
-      "tvl": 917006,
+      "tvl": 917029,
       "apy": 0,
       "apyBase": 0,
       "apyReward": null,
@@ -2536,11 +2686,13 @@
       "hist": {
         "apy": [
           0,
+          0,
           0
         ],
         "tvl": [
           917006,
-          917006
+          917006,
+          917029
         ]
       }
     }
@@ -2548,8 +2700,8 @@
   "rejected": {
     "stale": 0,
     "outlier": 0,
-    "dead": 6,
-    "belowFloor": 143
+    "dead": 5,
+    "belowFloor": 144
   },
   "rejectedNamed": [
     {
@@ -2566,7 +2718,13 @@
     },
     {
       "symbol": "USDC",
-      "project": "euler-v2",
+      "project": "morpho-midnight",
+      "reason": "DEAD",
+      "detail": "tvlUsd 0 (≤ 0 or absent)"
+    },
+    {
+      "symbol": "USDC",
+      "project": "morpho-midnight",
       "reason": "DEAD",
       "detail": "tvlUsd 0 (≤ 0 or absent)"
     },
@@ -2577,64 +2735,52 @@
       "detail": "tvlUsd 0 (≤ 0 or absent)"
     },
     {
-      "symbol": "USDC",
-      "project": "morpho-midnight",
-      "reason": "DEAD",
-      "detail": "tvlUsd 0 (≤ 0 or absent)"
-    },
-    {
-      "symbol": "USDC",
-      "project": "morpho-midnight",
-      "reason": "DEAD",
-      "detail": "tvlUsd 0 (≤ 0 or absent)"
-    },
-    {
       "symbol": "SYRUPUSDC-USDC",
       "project": "uniswap-v4",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $483,783 < $500,000"
+      "detail": "TVL $483,777 < $500,000"
     },
     {
       "symbol": "EURC",
       "project": "yo-protocol",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $472,283 < $500,000"
+      "detail": "TVL $472,336 < $500,000"
     },
     {
       "symbol": "USDC",
       "project": "mortgagefi",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $466,013 < $500,000"
+      "detail": "TVL $466,628 < $500,000"
     },
     {
       "symbol": "USDC-USDT",
       "project": "aerodrome-slipstream",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $465,682 < $500,000"
+      "detail": "TVL $465,702 < $500,000"
     },
     {
       "symbol": "GHO",
       "project": "fluid-lending",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $427,718 < $500,000"
+      "detail": "TVL $427,704 < $500,000"
     },
     {
       "symbol": "SJEUR",
       "project": "spectra-v2",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $411,869 < $500,000"
+      "detail": "TVL $411,871 < $500,000"
     },
     {
       "symbol": "SJEUR",
       "project": "spectra-v2",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $411,869 < $500,000"
+      "detail": "TVL $411,871 < $500,000"
     },
     {
       "symbol": "WARS-USDC",
       "project": "uniswap-v4",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $400,588 < $500,000"
+      "detail": "TVL $400,586 < $500,000"
     },
     {
       "symbol": "USDC",
@@ -2646,7 +2792,7 @@
       "symbol": "USDC",
       "project": "ipor-fusion",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $354,123 < $500,000"
+      "detail": "TVL $354,125 < $500,000"
     },
     {
       "symbol": "USDC",
@@ -2658,7 +2804,7 @@
       "symbol": "SYZUSD",
       "project": "morpho-blue",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $351,045 < $500,000"
+      "detail": "TVL $351,142 < $500,000"
     },
     {
       "symbol": "EDGEUSDC",
@@ -2670,91 +2816,79 @@
       "symbol": "USDC",
       "project": "beefy",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $343,638 < $500,000"
+      "detail": "TVL $343,648 < $500,000"
     },
     {
       "symbol": "USDZ",
       "project": "extra-finance-leverage-farming",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $339,745 < $500,000"
+      "detail": "TVL $339,401 < $500,000"
     },
     {
       "symbol": "ZCHF",
       "project": "frankencoin",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $338,485 < $500,000"
+      "detail": "TVL $338,160 < $500,000"
     },
     {
       "symbol": "YOUSD",
       "project": "morpho-blue",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $336,985 < $500,000"
-    },
-    {
-      "symbol": "USDC",
-      "project": "extra-finance-xlend",
-      "reason": "BELOW FLOOR",
-      "detail": "TVL $334,949 < $500,000"
+      "detail": "TVL $336,983 < $500,000"
     },
     {
       "symbol": "EUR-USDC",
       "project": "uniswap-v4",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $327,675 < $500,000"
+      "detail": "TVL $325,695 < $500,000"
     },
     {
       "symbol": "USDC",
       "project": "morpho-blue",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $316,024 < $500,000"
+      "detail": "TVL $316,021 < $500,000"
     },
     {
       "symbol": "DOLA-USDC",
       "project": "aerodrome-v1",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $305,549 < $500,000"
-    },
-    {
-      "symbol": "USDC-USDT",
-      "project": "uniswap-v3",
-      "reason": "BELOW FLOOR",
-      "detail": "TVL $297,509 < $500,000"
+      "detail": "TVL $305,530 < $500,000"
     },
     {
       "symbol": "SUPERTSLA",
       "project": "superform",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $291,347 < $500,000"
+      "detail": "TVL $291,411 < $500,000"
     },
     {
       "symbol": "YCSUSDC",
       "project": "morpho-blue",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $284,154 < $500,000"
+      "detail": "TVL $284,152 < $500,000"
     },
     {
       "symbol": "USDC-URM",
       "project": "uniswap-v3",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $282,027 < $500,000"
+      "detail": "TVL $282,035 < $500,000"
     },
     {
       "symbol": "SUSDAI",
       "project": "fluid-lending",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $279,911 < $500,000"
+      "detail": "TVL $279,907 < $500,000"
     },
     {
       "symbol": "USDC",
       "project": "beefy",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $272,187 < $500,000"
+      "detail": "TVL $272,191 < $500,000"
     },
     {
       "symbol": "SIUSD",
       "project": "infinifi",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $269,046 < $500,000"
+      "detail": "TVL $269,059 < $500,000"
     },
     {
       "symbol": "USDC-WCOP",
@@ -2769,6 +2903,18 @@
       "detail": "TVL $265,537 < $500,000"
     },
     {
+      "symbol": "USDC",
+      "project": "extra-finance-xlend",
+      "reason": "BELOW FLOOR",
+      "detail": "TVL $261,319 < $500,000"
+    },
+    {
+      "symbol": "USDC-USDT",
+      "project": "uniswap-v3",
+      "reason": "BELOW FLOOR",
+      "detail": "TVL $255,748 < $500,000"
+    },
+    {
       "symbol": "USDC-USDT",
       "project": "uniswap-v4",
       "reason": "BELOW FLOOR",
@@ -2778,19 +2924,19 @@
       "symbol": "USDC-USDT",
       "project": "uniswap-v4",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $247,834 < $500,000"
+      "detail": "TVL $247,836 < $500,000"
     },
     {
       "symbol": "SUSDAI-USDC",
       "project": "fluid-dex",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $246,407 < $500,000"
+      "detail": "TVL $246,408 < $500,000"
     },
     {
       "symbol": "APVCHF",
       "project": "morpho-blue",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $235,348 < $500,000"
+      "detail": "TVL $235,389 < $500,000"
     },
     {
       "symbol": "USDC",
@@ -2802,13 +2948,13 @@
       "symbol": "CSUSDC",
       "project": "morpho-blue",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $214,462 < $500,000"
+      "detail": "TVL $214,460 < $500,000"
     },
     {
       "symbol": "LOOPCUSHY",
       "project": "makina",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $199,990 < $500,000"
+      "detail": "TVL $199,987 < $500,000"
     },
     {
       "symbol": "USDC",
@@ -2820,25 +2966,25 @@
       "symbol": "MSUSD-USDC",
       "project": "aerodrome-v1",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $193,854 < $500,000"
+      "detail": "TVL $193,845 < $500,000"
     },
     {
       "symbol": "USDC",
       "project": "euler-v2",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $172,426 < $500,000"
+      "detail": "TVL $172,425 < $500,000"
     },
     {
       "symbol": "USDC",
       "project": "euler-v2",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $165,339 < $500,000"
+      "detail": "TVL $165,337 < $500,000"
     },
     {
       "symbol": "USDC",
       "project": "extra-finance-leverage-farming",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $162,515 < $500,000"
+      "detail": "TVL $162,513 < $500,000"
     },
     {
       "symbol": "USDC",
@@ -2850,25 +2996,25 @@
       "symbol": "GHO",
       "project": "aave-v3",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $152,856 < $500,000"
+      "detail": "TVL $152,851 < $500,000"
     },
     {
       "symbol": "USDC-AXLUSDC",
       "project": "pancakeswap-amm-v3",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $152,185 < $500,000"
+      "detail": "TVL $152,184 < $500,000"
     },
     {
       "symbol": "USDC",
       "project": "centrifuge-protocol",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $148,224 < $500,000"
+      "detail": "TVL $148,225 < $500,000"
     },
     {
       "symbol": "EURC-USDC",
       "project": "uniswap-v3",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $146,960 < $500,000"
+      "detail": "TVL $146,940 < $500,000"
     },
     {
       "symbol": "USDC",
@@ -2880,13 +3026,13 @@
       "symbol": "KRWQ-USDC",
       "project": "aerodrome-slipstream",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $143,386 < $500,000"
+      "detail": "TVL $143,396 < $500,000"
     },
     {
       "symbol": "USDC",
       "project": "beefy",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $138,370 < $500,000"
+      "detail": "TVL $138,620 < $500,000"
     },
     {
       "symbol": "USDC",
@@ -2904,37 +3050,37 @@
       "symbol": "EURC-USDC",
       "project": "pancakeswap-amm-v3",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $118,222 < $500,000"
+      "detail": "TVL $118,235 < $500,000"
     },
     {
       "symbol": "YUTY",
       "project": "pendle-v2",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $114,879 < $500,000"
+      "detail": "TVL $114,882 < $500,000"
     },
     {
       "symbol": "YUTY",
       "project": "pendle-v2",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $114,879 < $500,000"
+      "detail": "TVL $114,882 < $500,000"
     },
     {
       "symbol": "EURC-USDC",
       "project": "aerodrome-slipstream",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $113,827 < $500,000"
+      "detail": "TVL $113,853 < $500,000"
     },
     {
       "symbol": "USDC",
       "project": "ipor-fusion",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $105,876 < $500,000"
+      "detail": "TVL $105,877 < $500,000"
     },
     {
       "symbol": "USDC-SBC",
       "project": "uniswap-v3",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $102,193 < $500,000"
+      "detail": "TVL $102,094 < $500,000"
     },
     {
       "symbol": "STEAKUSDCFARCASTER",
@@ -2946,7 +3092,7 @@
       "symbol": "OUSDT-USDC",
       "project": "aerodrome-slipstream",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $95,255 < $500,000"
+      "detail": "TVL $95,251 < $500,000"
     },
     {
       "symbol": "DTEURC",
@@ -2958,31 +3104,31 @@
       "symbol": "USDZ-USDC",
       "project": "aerodrome-v1",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $91,964 < $500,000"
+      "detail": "TVL $91,907 < $500,000"
     },
     {
       "symbol": "USDC",
       "project": "ample",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $91,458 < $500,000"
+      "detail": "TVL $91,538 < $500,000"
     },
     {
       "symbol": "EURC-USDC",
       "project": "alien-base-v3",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $91,031 < $500,000"
+      "detail": "TVL $91,042 < $500,000"
     },
     {
       "symbol": "USDC",
       "project": "mortgagefi",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $90,499 < $500,000"
+      "detail": "TVL $90,621 < $500,000"
     },
     {
       "symbol": "HYUSD-EUSD",
       "project": "aerodrome-v1",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $84,476 < $500,000"
+      "detail": "TVL $84,445 < $500,000"
     },
     {
       "symbol": "USDC-USDT",
@@ -2994,13 +3140,13 @@
       "symbol": "ZVUSDT",
       "project": "zircuit-finance",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $74,593 < $500,000"
+      "detail": "TVL $74,604 < $500,000"
     },
     {
       "symbol": "USDC-USDT",
       "project": "uniswap-v4",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $72,545 < $500,000"
+      "detail": "TVL $72,546 < $500,000"
     },
     {
       "symbol": "USDC",
@@ -3012,31 +3158,31 @@
       "symbol": "USDC-USDT",
       "project": "beefy",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $69,547 < $500,000"
+      "detail": "TVL $69,555 < $500,000"
     },
     {
       "symbol": "REUSD",
       "project": "pendle-v2",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $67,251 < $500,000"
+      "detail": "TVL $67,279 < $500,000"
     },
     {
       "symbol": "REUSD",
       "project": "pendle-v2",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $67,251 < $500,000"
+      "detail": "TVL $67,279 < $500,000"
     },
     {
       "symbol": "EUSD-USDC",
       "project": "aerodrome-v1",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $65,746 < $500,000"
+      "detail": "TVL $65,731 < $500,000"
     },
     {
       "symbol": "EURAU-EURC",
       "project": "aerodrome-slipstream",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $65,338 < $500,000"
+      "detail": "TVL $65,348 < $500,000"
     },
     {
       "symbol": "EURAU-USDC",
@@ -3054,37 +3200,37 @@
       "symbol": "EURC-USDC",
       "project": "aerodrome-slipstream",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $59,357 < $500,000"
+      "detail": "TVL $59,373 < $500,000"
     },
     {
       "symbol": "SUPERTSLA",
       "project": "pendle-v2",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $58,466 < $500,000"
+      "detail": "TVL $58,514 < $500,000"
     },
     {
       "symbol": "SUPERTSLA",
       "project": "pendle-v2",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $58,466 < $500,000"
+      "detail": "TVL $58,514 < $500,000"
     },
     {
       "symbol": "BRS-USDC",
       "project": "uniswap-v4",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $58,272 < $500,000"
+      "detail": "TVL $58,199 < $500,000"
     },
     {
       "symbol": "MSUSD-USDC",
       "project": "aerodrome-slipstream",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $58,136 < $500,000"
+      "detail": "TVL $58,131 < $500,000"
     },
     {
       "symbol": "USDC",
       "project": "snowbl-capital",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $57,921 < $500,000"
+      "detail": "TVL $57,922 < $500,000"
     },
     {
       "symbol": "HYUSD",
@@ -3102,7 +3248,7 @@
       "symbol": "SYRUPUSDC",
       "project": "aave-v3",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $50,445 < $500,000"
+      "detail": "TVL $50,443 < $500,000"
     },
     {
       "symbol": "EURC",
@@ -3114,7 +3260,7 @@
       "symbol": "ETHENAUSDC",
       "project": "morpho-blue",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $47,221 < $500,000"
+      "detail": "TVL $47,220 < $500,000"
     },
     {
       "symbol": "USDC",
@@ -3135,22 +3281,28 @@
       "detail": "TVL $44,364 < $500,000"
     },
     {
-      "symbol": "GTUSDCF",
-      "project": "morpho-blue",
-      "reason": "BELOW FLOOR",
-      "detail": "TVL $44,017 < $500,000"
-    },
-    {
       "symbol": "USDC",
       "project": "morpho-blue",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $43,382 < $500,000"
+      "detail": "TVL $44,089 < $500,000"
+    },
+    {
+      "symbol": "GTUSDCF",
+      "project": "morpho-blue",
+      "reason": "BELOW FLOOR",
+      "detail": "TVL $43,714 < $500,000"
     },
     {
       "symbol": "USDC",
       "project": "euler-v2",
       "reason": "BELOW FLOOR",
-      "detail": "TVL $41,291 < $500,000"
+      "detail": "TVL $41,290 < $500,000"
+    },
+    {
+      "symbol": "MSUSD-USDC",
+      "project": "beefy",
+      "reason": "BELOW FLOOR",
+      "detail": "TVL $38,394 < $500,000"
     }
   ],
   "integrity": {
@@ -3161,11 +3313,11 @@
     "id": "062ba2ef-c132-4989-8e67-0ea2ebd37888",
     "project": "harvest-finance",
     "symbol": "USDC",
-    "tvl": 1524793,
+    "tvl": 1524840,
     "apy": 32.06,
     "apyBase": 32.06,
     "apyReward": null,
-    "apyPct1D": -0.36,
+    "apyPct1D": -0.37,
     "underlyingTokens": [
       "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
     ]
@@ -3176,7 +3328,7 @@
     "rejected": 0
   },
   "crosscheck": {
-    "checkedAt": "2026-12-13T16:19:31.927Z",
+    "checkedAt": "2026-12-13T16:24:33.869Z",
     "method": "getReserves() read directly from pool contracts via public Base RPC (read-only, no wallet, no funds)",
     "rpc": "mainnet.base.org + public fallbacks",
     "pools": [],
@@ -3186,9 +3338,9 @@
       "pegFlags": 0,
       "skipped": 0
     },
-    "blockNumber": "69941982",
-    "blockTs": "2026-12-13T16:19:32.000Z",
-    "verifyAt": "https://basescan.org/block/69941982"
+    "blockNumber": "69943492",
+    "blockTs": "2026-12-13T16:24:34.000Z",
+    "verifyAt": "https://basescan.org/block/69943492"
   },
   "xrefStats": {
     "events": 1512,
