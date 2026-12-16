@@ -2,6 +2,138 @@
   "events": [
     {
       "type": "TVL_SHIFT",
+      "poolId": "5c0269ab-23f6-569a-bbb8-139582710c62",
+      "pool": {
+        "id": "5c0269ab-23f6-569a-bbb8-139582710c62",
+        "project": "spiko",
+        "symbol": "EURSAFO",
+        "tvl": 9607231,
+        "apy": 2.7968,
+        "apyBase": 2.7968,
+        "apyReward": null,
+        "apyPct1D": 0.07415,
+        "underlyingTokens": [
+          "0xd879846cbe20751bde8a9342a3cca00a3e56ca47"
+        ]
+      },
+      "before": {
+        "tvl": 18169526,
+        "ts": 1797388027163
+      },
+      "after": {
+        "tvl": 9607231
+      },
+      "delta": -47.12,
+      "trigger": "TVL moved ≥ 25% vs ~24h ago",
+      "id": "EVT-1522",
+      "ts": "2026-12-16T19:38:22.967Z",
+      "factLine": "EURSAFO (spiko) on Base: TVL moved from $18.2M to $9.6M (-47.12% vs ~24h ago). APY is 2.7968%. Source: DeFiLlama yields endpoint.",
+      "source": {
+        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
+        "fields": [
+          "pool (id)",
+          "chain",
+          "project",
+          "symbol",
+          "stablecoin",
+          "tvlUsd",
+          "underlyingTokens",
+          "apy",
+          "apyBase",
+          "apyReward",
+          "apyPct1D"
+        ],
+        "fetchedAt": "2026-12-16T19:38:22.967Z"
+      },
+      "summary": {
+        "text": null,
+        "source": "keyless — no LLM configured"
+      },
+      "rawFile": "raw-base-stable-2026-12-16T19-38-22.json",
+      "crosscheckEntry": null,
+      "crossRef": {
+        "claims": [
+          {
+            "id": "TVL",
+            "claim": "TVL $9,607,231",
+            "verdict": "UNVERIFIED",
+            "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
+            "via": "awaiting on-chain cross-check",
+            "link": null
+          }
+        ],
+        "sources": [],
+        "checkedAt": "2026-12-16T19:38:22.967Z"
+      }
+    },
+    {
+      "type": "TVL_SHIFT",
+      "poolId": "8effe170-aa11-5439-add2-52ecb4951822",
+      "pool": {
+        "id": "8effe170-aa11-5439-add2-52ecb4951822",
+        "project": "spiko",
+        "symbol": "USTBL",
+        "tvl": 923045,
+        "apy": 3.82651,
+        "apyBase": 3.82651,
+        "apyReward": null,
+        "apyPct1D": -0.11715,
+        "underlyingTokens": [
+          "0xe4880249745eAc5F1eD9d8F7DF844792D560e750"
+        ]
+      },
+      "before": {
+        "tvl": 2346220,
+        "ts": 1797388027163
+      },
+      "after": {
+        "tvl": 923045
+      },
+      "delta": -60.66,
+      "trigger": "TVL moved ≥ 25% vs ~24h ago",
+      "id": "EVT-1523",
+      "ts": "2026-12-16T19:38:22.967Z",
+      "factLine": "USTBL (spiko) on Base: TVL moved from $2.3M to $923.0K (-60.66% vs ~24h ago). APY is 3.82651%. Source: DeFiLlama yields endpoint.",
+      "source": {
+        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
+        "fields": [
+          "pool (id)",
+          "chain",
+          "project",
+          "symbol",
+          "stablecoin",
+          "tvlUsd",
+          "underlyingTokens",
+          "apy",
+          "apyBase",
+          "apyReward",
+          "apyPct1D"
+        ],
+        "fetchedAt": "2026-12-16T19:38:22.967Z"
+      },
+      "summary": {
+        "text": null,
+        "source": "keyless — no LLM configured"
+      },
+      "rawFile": "raw-base-stable-2026-12-16T19-38-22.json",
+      "crosscheckEntry": null,
+      "crossRef": {
+        "claims": [
+          {
+            "id": "TVL",
+            "claim": "TVL $923,045",
+            "verdict": "UNVERIFIED",
+            "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
+            "via": "awaiting on-chain cross-check",
+            "link": null
+          }
+        ],
+        "sources": [],
+        "checkedAt": "2026-12-16T19:38:22.967Z"
+      }
+    },
+    {
+      "type": "TVL_SHIFT",
       "poolId": "fd57ccf3-c573-57a3-9947-bdc05c4d3d1d",
       "pool": {
         "id": "fd57ccf3-c573-57a3-9947-bdc05c4d3d1d",
@@ -35385,260 +35517,6 @@
           }
         ],
         "checkedAt": "2026-10-23T18:23:54.128Z"
-      }
-    },
-    {
-      "type": "APY_JUMP",
-      "poolId": "9652fa5a-8b82-4b48-b1b8-5a5d41ddcc42",
-      "pool": {
-        "id": "9652fa5a-8b82-4b48-b1b8-5a5d41ddcc42",
-        "project": "aerodrome-v1",
-        "symbol": "MSUSD-USDC",
-        "tvl": 661129,
-        "apy": 196.78957,
-        "apyBase": null,
-        "apyReward": 196.78957,
-        "apyPct1D": 45.00188,
-        "underlyingTokens": [
-          "0x526728DBc96689597F85ae4cd716d4f7fCcBAE9d",
-          "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
-        ]
-      },
-      "before": {
-        "apy": 194.47724,
-        "tvl": 666407
-      },
-      "after": {
-        "apy": 196.78957,
-        "tvl": 661129
-      },
-      "delta": 2.31,
-      "trigger": "APY rose ≥ 2 percentage points between consecutive scans",
-      "id": "EVT-1023",
-      "ts": "2026-10-23T16:27:34.280Z",
-      "factLine": "MSUSD-USDC (aerodrome-v1) on Base: APY moved from 194.47724% to 196.78957% (+2.31 percentage points). TVL $661.1K. Source: DeFiLlama yields endpoint.",
-      "source": {
-        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
-        "fields": [
-          "pool (id)",
-          "chain",
-          "project",
-          "symbol",
-          "stablecoin",
-          "tvlUsd",
-          "underlyingTokens",
-          "apy",
-          "apyBase",
-          "apyReward",
-          "apyPct1D"
-        ],
-        "fetchedAt": "2026-10-23T16:27:34.280Z"
-      },
-      "summary": {
-        "text": null,
-        "source": "keyless — no LLM configured"
-      },
-      "rawFile": "raw-base-stable-2026-10-23T16-27-34.json",
-      "crosscheckEntry": {
-        "poolId": "9652fa5a-8b82-4b48-b1b8-5a5d41ddcc42",
-        "symbol": "MSUSD-USDC",
-        "project": "aerodrome-v1",
-        "status": "verified",
-        "dfdTvl": 661129,
-        "poolAddress": "0xcefc8b799a8ee5d9b312aeca73262645d664aaf7",
-        "basescan": "https://basescan.org/address/0xcefc8b799a8ee5d9b312aeca73262645d664aaf7",
-        "reserve0": 504231.5662694329,
-        "reserve1": 217031.13126,
-        "prices": {
-          "MSUSD": 0.880306,
-          "USDC": 1
-        },
-        "onchainTvl": 660909,
-        "devPct": 0,
-        "pegFlags": [
-          {
-            "symbol": "MSUSD",
-            "price": 0.880306,
-            "peg": "$1",
-            "offPegPct": -12,
-            "refUsd": 1
-          }
-        ],
-        "blockNumber": "52991753",
-        "blockTs": "2026-10-23T16:27:33.000Z"
-      },
-      "crossRef": {
-        "claims": [
-          {
-            "id": "TVL",
-            "claim": "TVL $661,129",
-            "verdict": "CORROBORATED",
-            "detail": "on-chain reserves at block 52991753 = $660,909 (Δ 0% vs DeFiLlama)",
-            "via": "pool contract getReserves() · https://basescan.org/address/0xcefc8b799a8ee5d9b312aeca73262645d664aaf7",
-            "link": "https://basescan.org/address/0xcefc8b799a8ee5d9b312aeca73262645d664aaf7"
-          },
-          {
-            "id": "PEG",
-            "claim": "MSUSD treated as $-stable",
-            "verdict": "PEG DEVIATION",
-            "detail": "MSUSD trading at $0.8803 — 12.0% below its $1 peg (peg ref $1) per CoinGecko. An APY on this token is not USD yield at face value.",
-            "via": "CoinGecko /coins/metronome-synth-usd",
-            "link": "https://www.coingecko.com/en/coins/metronome-synth-usd"
-          },
-          {
-            "id": "PEG",
-            "claim": "USDC treated as $-stable",
-            "verdict": "INDEPENDENT-SOURCE-MATCH",
-            "detail": "USDC at $1.00000 per CoinGecko (Δ 0.00% vs $1)",
-            "via": "CoinGecko /coins/usd-coin",
-            "link": "https://www.coingecko.com/en/coins/usd-coin"
-          }
-        ],
-        "sources": [
-          {
-            "name": "Basescan (on-chain)",
-            "url": "https://basescan.org/address/0xcefc8b799a8ee5d9b312aeca73262645d664aaf7",
-            "fetchedAt": "2026-10-23T16:27:34.280Z"
-          },
-          {
-            "name": "CoinGecko · MSUSD",
-            "url": "https://www.coingecko.com/en/coins/metronome-synth-usd",
-            "fetchedAt": "2026-10-23T16:27:34.280Z"
-          },
-          {
-            "name": "CoinGecko · USDC",
-            "url": "https://www.coingecko.com/en/coins/usd-coin",
-            "fetchedAt": "2026-10-23T16:27:34.280Z"
-          }
-        ],
-        "checkedAt": "2026-10-23T16:27:34.280Z"
-      }
-    },
-    {
-      "type": "APY_COLLAPSE",
-      "poolId": "9652fa5a-8b82-4b48-b1b8-5a5d41ddcc42",
-      "pool": {
-        "id": "9652fa5a-8b82-4b48-b1b8-5a5d41ddcc42",
-        "project": "aerodrome-v1",
-        "symbol": "MSUSD-USDC",
-        "tvl": 666407,
-        "apy": 194.47724,
-        "apyBase": null,
-        "apyReward": 194.47724,
-        "apyPct1D": 41.91712,
-        "underlyingTokens": [
-          "0x526728DBc96689597F85ae4cd716d4f7fCcBAE9d",
-          "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
-        ]
-      },
-      "before": {
-        "apy": 196.59764,
-        "tvl": 668441
-      },
-      "after": {
-        "apy": 194.47724,
-        "tvl": 666407
-      },
-      "delta": -2.12,
-      "trigger": "APY fell ≥ 2 percentage points between consecutive scans",
-      "id": "EVT-1022",
-      "ts": "2026-10-23T15:26:58.545Z",
-      "factLine": "MSUSD-USDC (aerodrome-v1) on Base: APY moved from 196.59764% to 194.47724% (-2.12 percentage points). TVL $666.4K. Source: DeFiLlama yields endpoint.",
-      "source": {
-        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
-        "fields": [
-          "pool (id)",
-          "chain",
-          "project",
-          "symbol",
-          "stablecoin",
-          "tvlUsd",
-          "underlyingTokens",
-          "apy",
-          "apyBase",
-          "apyReward",
-          "apyPct1D"
-        ],
-        "fetchedAt": "2026-10-23T15:26:58.545Z"
-      },
-      "summary": {
-        "text": null,
-        "source": "keyless — no LLM configured"
-      },
-      "rawFile": "raw-base-stable-2026-10-23T15-26-58.json",
-      "crosscheckEntry": {
-        "poolId": "9652fa5a-8b82-4b48-b1b8-5a5d41ddcc42",
-        "symbol": "MSUSD-USDC",
-        "project": "aerodrome-v1",
-        "status": "verified",
-        "dfdTvl": 666407,
-        "poolAddress": "0xcefc8b799a8ee5d9b312aeca73262645d664aaf7",
-        "basescan": "https://basescan.org/address/0xcefc8b799a8ee5d9b312aeca73262645d664aaf7",
-        "reserve0": 504276.6139252261,
-        "reserve1": 216991.436202,
-        "prices": {
-          "MSUSD": 0.880545,
-          "USDC": 1
-        },
-        "onchainTvl": 661030,
-        "devPct": 0.8,
-        "pegFlags": [
-          {
-            "symbol": "MSUSD",
-            "price": 0.880545,
-            "peg": "$1",
-            "offPegPct": -11.9,
-            "refUsd": 1
-          }
-        ],
-        "blockNumber": "52989936",
-        "blockTs": "2026-10-23T15:26:59.000Z"
-      },
-      "crossRef": {
-        "claims": [
-          {
-            "id": "TVL",
-            "claim": "TVL $666,407",
-            "verdict": "CORROBORATED",
-            "detail": "on-chain reserves at block 52989936 = $661,030 (Δ 0.8% vs DeFiLlama)",
-            "via": "pool contract getReserves() · https://basescan.org/address/0xcefc8b799a8ee5d9b312aeca73262645d664aaf7",
-            "link": "https://basescan.org/address/0xcefc8b799a8ee5d9b312aeca73262645d664aaf7"
-          },
-          {
-            "id": "PEG",
-            "claim": "MSUSD treated as $-stable",
-            "verdict": "PEG DEVIATION",
-            "detail": "MSUSD trading at $0.8805 — 11.9% below its $1 peg (peg ref $1) per CoinGecko. An APY on this token is not USD yield at face value.",
-            "via": "CoinGecko /coins/metronome-synth-usd",
-            "link": "https://www.coingecko.com/en/coins/metronome-synth-usd"
-          },
-          {
-            "id": "PEG",
-            "claim": "USDC treated as $-stable",
-            "verdict": "INDEPENDENT-SOURCE-MATCH",
-            "detail": "USDC at $1.00000 per CoinGecko (Δ 0.00% vs $1)",
-            "via": "CoinGecko /coins/usd-coin",
-            "link": "https://www.coingecko.com/en/coins/usd-coin"
-          }
-        ],
-        "sources": [
-          {
-            "name": "Basescan (on-chain)",
-            "url": "https://basescan.org/address/0xcefc8b799a8ee5d9b312aeca73262645d664aaf7",
-            "fetchedAt": "2026-10-23T15:26:58.545Z"
-          },
-          {
-            "name": "CoinGecko · MSUSD",
-            "url": "https://www.coingecko.com/en/coins/metronome-synth-usd",
-            "fetchedAt": "2026-10-23T15:26:58.545Z"
-          },
-          {
-            "name": "CoinGecko · USDC",
-            "url": "https://www.coingecko.com/en/coins/usd-coin",
-            "fetchedAt": "2026-10-23T15:26:58.545Z"
-          }
-        ],
-        "checkedAt": "2026-10-23T15:26:58.545Z"
       }
     }
   ]
