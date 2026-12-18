@@ -2,6 +2,72 @@
   "events": [
     {
       "type": "TVL_SHIFT",
+      "poolId": "fd57ccf3-c573-57a3-9947-bdc05c4d3d1d",
+      "pool": {
+        "id": "fd57ccf3-c573-57a3-9947-bdc05c4d3d1d",
+        "project": "aave-v4",
+        "symbol": "USDC",
+        "tvl": 2044992,
+        "apy": 4.6398,
+        "apyBase": 2.83233,
+        "apyReward": 1.80748,
+        "apyPct1D": -0.32139,
+        "underlyingTokens": [
+          "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+        ]
+      },
+      "before": {
+        "tvl": 1610351,
+        "ts": 1797534048790
+      },
+      "after": {
+        "tvl": 2044992
+      },
+      "delta": 26.99,
+      "trigger": "TVL moved ≥ 25% vs ~24h ago",
+      "id": "EVT-1530",
+      "ts": "2026-12-18T09:27:06.423Z",
+      "factLine": "USDC (aave-v4) on Base: TVL moved from $1.6M to $2.0M (+26.99% vs ~24h ago). APY is 4.6398%. Source: DeFiLlama yields endpoint.",
+      "source": {
+        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
+        "fields": [
+          "pool (id)",
+          "chain",
+          "project",
+          "symbol",
+          "stablecoin",
+          "tvlUsd",
+          "underlyingTokens",
+          "apy",
+          "apyBase",
+          "apyReward",
+          "apyPct1D"
+        ],
+        "fetchedAt": "2026-12-18T09:27:06.423Z"
+      },
+      "summary": {
+        "text": null,
+        "source": "keyless — no LLM configured"
+      },
+      "rawFile": "raw-base-stable-2026-12-18T09-27-06.json",
+      "crosscheckEntry": null,
+      "crossRef": {
+        "claims": [
+          {
+            "id": "TVL",
+            "claim": "TVL $2,044,992",
+            "verdict": "UNVERIFIED",
+            "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
+            "via": "awaiting on-chain cross-check",
+            "link": null
+          }
+        ],
+        "sources": [],
+        "checkedAt": "2026-12-18T09:27:06.423Z"
+      }
+    },
+    {
+      "type": "TVL_SHIFT",
       "poolId": "097b18e2-9232-4c44-bd2e-502de4ba889e",
       "pool": {
         "id": "097b18e2-9232-4c44-bd2e-502de4ba889e",
@@ -35261,72 +35327,6 @@
           {
             "id": "TVL",
             "claim": "TVL $784,034",
-            "verdict": "UNVERIFIED",
-            "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
-            "via": "awaiting on-chain cross-check",
-            "link": null
-          }
-        ],
-        "sources": [],
-        "checkedAt": "2026-10-24T07:26:20.153Z"
-      }
-    },
-    {
-      "type": "TVL_SHIFT",
-      "poolId": "77da7e88-b7a2-5e66-9fd8-19fd33c7e281",
-      "pool": {
-        "id": "77da7e88-b7a2-5e66-9fd8-19fd33c7e281",
-        "project": "harvest-finance",
-        "symbol": "USDC",
-        "tvl": 637576,
-        "apy": 7.01,
-        "apyBase": 7.01,
-        "apyReward": null,
-        "apyPct1D": 0.34,
-        "underlyingTokens": [
-          "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
-        ]
-      },
-      "before": {
-        "tvl": 901901,
-        "ts": 1792768612485
-      },
-      "after": {
-        "tvl": 637576
-      },
-      "delta": -29.31,
-      "trigger": "TVL moved ≥ 25% vs ~24h ago",
-      "id": "EVT-1031",
-      "ts": "2026-10-24T07:26:20.153Z",
-      "factLine": "USDC (harvest-finance) on Base: TVL moved from $901.9K to $637.6K (-29.31% vs ~24h ago). APY is 7.01%. Source: DeFiLlama yields endpoint.",
-      "source": {
-        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
-        "fields": [
-          "pool (id)",
-          "chain",
-          "project",
-          "symbol",
-          "stablecoin",
-          "tvlUsd",
-          "underlyingTokens",
-          "apy",
-          "apyBase",
-          "apyReward",
-          "apyPct1D"
-        ],
-        "fetchedAt": "2026-10-24T07:26:20.153Z"
-      },
-      "summary": {
-        "text": null,
-        "source": "keyless — no LLM configured"
-      },
-      "rawFile": "raw-base-stable-2026-10-24T07-26-20.json",
-      "crosscheckEntry": null,
-      "crossRef": {
-        "claims": [
-          {
-            "id": "TVL",
-            "claim": "TVL $637,576",
             "verdict": "UNVERIFIED",
             "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
             "via": "awaiting on-chain cross-check",
