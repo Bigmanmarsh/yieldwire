@@ -2,6 +2,95 @@
   "events": [
     {
       "type": "TVL_SHIFT",
+      "poolId": "cb799bf9-80c7-5e2a-a560-efb5756a82bd",
+      "pool": {
+        "id": "cb799bf9-80c7-5e2a-a560-efb5756a82bd",
+        "project": "uniswap-v4",
+        "symbol": "USDC-OUSD",
+        "tvl": 5997702,
+        "apy": 0.05283,
+        "apyBase": 0.05283,
+        "apyReward": null,
+        "apyPct1D": -0.02044,
+        "underlyingTokens": [
+          "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "0xb2000000000000000000002feb517dfec7415344"
+        ]
+      },
+      "before": {
+        "tvl": 3999294,
+        "ts": 1797883117198
+      },
+      "after": {
+        "tvl": 5997702
+      },
+      "delta": 49.97,
+      "trigger": "TVL moved ≥ 25% vs ~24h ago",
+      "id": "EVT-1549",
+      "ts": "2026-12-22T16:02:41.970Z",
+      "factLine": "USDC-OUSD (uniswap-v4) on Base: TVL moved from $4.0M to $6.0M (+49.97% vs ~24h ago). APY is 0.05283%. Source: DeFiLlama yields endpoint.",
+      "source": {
+        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
+        "fields": [
+          "pool (id)",
+          "chain",
+          "project",
+          "symbol",
+          "stablecoin",
+          "tvlUsd",
+          "underlyingTokens",
+          "apy",
+          "apyBase",
+          "apyReward",
+          "apyPct1D"
+        ],
+        "fetchedAt": "2026-12-22T16:02:41.970Z"
+      },
+      "summary": {
+        "text": null,
+        "source": "keyless — no LLM configured"
+      },
+      "rawFile": "raw-base-stable-2026-12-22T16-02-41.json",
+      "crosscheckEntry": null,
+      "crossRef": {
+        "claims": [
+          {
+            "id": "TVL",
+            "claim": "TVL $5,997,702",
+            "verdict": "UNVERIFIED",
+            "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
+            "via": "awaiting on-chain cross-check",
+            "link": null
+          },
+          {
+            "id": "PEG",
+            "claim": "USDC treated as $-stable",
+            "verdict": "INDEPENDENT-SOURCE-MATCH",
+            "detail": "USDC at $0.99971 per CoinGecko (Δ -0.03% vs $1)",
+            "via": "CoinGecko /coins/usd-coin",
+            "link": "https://www.coingecko.com/en/coins/usd-coin"
+          },
+          {
+            "id": "PEG",
+            "claim": "OUSD treated as $-stable",
+            "verdict": "UNVERIFIED",
+            "detail": "independent price unavailable this run",
+            "via": "CoinGecko",
+            "link": null
+          }
+        ],
+        "sources": [
+          {
+            "name": "CoinGecko · USDC",
+            "url": "https://www.coingecko.com/en/coins/usd-coin",
+            "fetchedAt": "2026-12-22T16:02:41.970Z"
+          }
+        ],
+        "checkedAt": "2026-12-22T16:02:41.970Z"
+      }
+    },
+    {
+      "type": "TVL_SHIFT",
       "poolId": "6d55e2fb-ca34-57f5-b7d1-884c2ed9408b",
       "pool": {
         "id": "6d55e2fb-ca34-57f5-b7d1-884c2ed9408b",
@@ -34944,101 +35033,6 @@
         ],
         "sources": [],
         "checkedAt": "2026-10-25T17:23:45.238Z"
-      }
-    },
-    {
-      "type": "APY_JUMP",
-      "poolId": "ba557f7e-f287-45a9-bc37-8f3a24ca05c7",
-      "pool": {
-        "id": "ba557f7e-f287-45a9-bc37-8f3a24ca05c7",
-        "project": "aerodrome-slipstream",
-        "symbol": "USDC-USDT",
-        "tvl": 603395,
-        "apy": 24.12155,
-        "apyBase": 24.12155,
-        "apyReward": 0,
-        "apyPct1D": 6.32743,
-        "underlyingTokens": [
-          "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-          "0xfde4C96c8593536E31F229EA8f37b2ADa2699bb2"
-        ]
-      },
-      "before": {
-        "apy": 2.03338,
-        "tvl": 603224
-      },
-      "after": {
-        "apy": 24.12155,
-        "tvl": 603395
-      },
-      "delta": 22.09,
-      "trigger": "APY rose ≥ 2 percentage points between consecutive scans",
-      "id": "EVT-1049",
-      "ts": "2026-10-25T16:23:07.757Z",
-      "factLine": "USDC-USDT (aerodrome-slipstream) on Base: APY moved from 2.03338% to 24.12155% (+22.09 percentage points). TVL $603.4K. Source: DeFiLlama yields endpoint.",
-      "source": {
-        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
-        "fields": [
-          "pool (id)",
-          "chain",
-          "project",
-          "symbol",
-          "stablecoin",
-          "tvlUsd",
-          "underlyingTokens",
-          "apy",
-          "apyBase",
-          "apyReward",
-          "apyPct1D"
-        ],
-        "fetchedAt": "2026-10-25T16:23:07.757Z"
-      },
-      "summary": {
-        "text": null,
-        "source": "keyless — no LLM configured"
-      },
-      "rawFile": "raw-base-stable-2026-10-25T16-23-07.json",
-      "crosscheckEntry": null,
-      "crossRef": {
-        "claims": [
-          {
-            "id": "TVL",
-            "claim": "TVL $603,395",
-            "verdict": "UNVERIFIED",
-            "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
-            "via": "awaiting on-chain cross-check",
-            "link": null
-          },
-          {
-            "id": "PEG",
-            "claim": "USDC treated as $-stable",
-            "verdict": "INDEPENDENT-SOURCE-MATCH",
-            "detail": "USDC at $0.99954 per CoinGecko (Δ -0.05% vs $1)",
-            "via": "CoinGecko /coins/usd-coin",
-            "link": "https://www.coingecko.com/en/coins/usd-coin"
-          },
-          {
-            "id": "PEG",
-            "claim": "USDT treated as $-stable",
-            "verdict": "INDEPENDENT-SOURCE-MATCH",
-            "detail": "USDT at $0.99901 per CoinGecko (Δ -0.10% vs $1)",
-            "via": "CoinGecko /coins/tether",
-            "link": "https://www.coingecko.com/en/coins/tether"
-          }
-        ],
-        "sources": [
-          {
-            "name": "CoinGecko · USDC",
-            "url": "https://www.coingecko.com/en/coins/usd-coin",
-            "fetchedAt": "2026-10-25T16:23:07.757Z"
-          },
-          {
-            "name": "CoinGecko · USDT",
-            "url": "https://www.coingecko.com/en/coins/tether",
-            "fetchedAt": "2026-10-25T16:23:07.757Z"
-          }
-        ],
-        "checkedAt": "2026-10-25T16:23:07.757Z"
       }
     }
   ]
