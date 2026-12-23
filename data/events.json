@@ -2,6 +2,72 @@
   "events": [
     {
       "type": "TVL_SHIFT",
+      "poolId": "ba68527f-8ec2-4c55-827a-8f4673ae047c",
+      "pool": {
+        "id": "ba68527f-8ec2-4c55-827a-8f4673ae047c",
+        "project": "morpho-blue",
+        "symbol": "STEAKUSDC",
+        "tvl": 297072774,
+        "apy": 4.28881,
+        "apyBase": 4.28881,
+        "apyReward": null,
+        "apyPct1D": -0.12743,
+        "underlyingTokens": [
+          "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+        ]
+      },
+      "before": {
+        "tvl": 217934019,
+        "ts": 1797969592667
+      },
+      "after": {
+        "tvl": 297072774
+      },
+      "delta": 36.31,
+      "trigger": "TVL moved ≥ 25% vs ~24h ago",
+      "id": "EVT-1557",
+      "ts": "2026-12-23T18:28:03.264Z",
+      "factLine": "STEAKUSDC (morpho-blue) on Base: TVL moved from $217.9M to $297.1M (+36.31% vs ~24h ago). APY is 4.28881%. Source: DeFiLlama yields endpoint.",
+      "source": {
+        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
+        "fields": [
+          "pool (id)",
+          "chain",
+          "project",
+          "symbol",
+          "stablecoin",
+          "tvlUsd",
+          "underlyingTokens",
+          "apy",
+          "apyBase",
+          "apyReward",
+          "apyPct1D"
+        ],
+        "fetchedAt": "2026-12-23T18:28:03.264Z"
+      },
+      "summary": {
+        "text": null,
+        "source": "keyless — no LLM configured"
+      },
+      "rawFile": "raw-base-stable-2026-12-23T18-28-03.json",
+      "crosscheckEntry": null,
+      "crossRef": {
+        "claims": [
+          {
+            "id": "TVL",
+            "claim": "TVL $297,072,774",
+            "verdict": "UNVERIFIED",
+            "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
+            "via": "awaiting on-chain cross-check",
+            "link": null
+          }
+        ],
+        "sources": [],
+        "checkedAt": "2026-12-23T18:28:03.264Z"
+      }
+    },
+    {
+      "type": "TVL_SHIFT",
       "poolId": "cca340f1-03e7-5097-8d7c-f07def190cc2",
       "pool": {
         "id": "cca340f1-03e7-5097-8d7c-f07def190cc2",
@@ -34804,72 +34870,6 @@
           }
         ],
         "checkedAt": "2026-10-26T09:27:27.070Z"
-      }
-    },
-    {
-      "type": "TVL_SHIFT",
-      "poolId": "7536ed73-da02-409c-bfb9-9ee69de7a426",
-      "pool": {
-        "id": "7536ed73-da02-409c-bfb9-9ee69de7a426",
-        "project": "fluid-lending",
-        "symbol": "SUSDAI",
-        "tvl": 1963903,
-        "apy": 0,
-        "apyBase": 0,
-        "apyReward": null,
-        "apyPct1D": 0,
-        "underlyingTokens": [
-          "0x0b2b2b2076d95dda7817e785989fe353fe955ef9"
-        ]
-      },
-      "before": {
-        "tvl": 2634914,
-        "ts": 1792929804709
-      },
-      "after": {
-        "tvl": 1963903
-      },
-      "delta": -25.47,
-      "trigger": "TVL moved ≥ 25% vs ~24h ago",
-      "id": "EVT-1057",
-      "ts": "2026-10-26T08:26:49.624Z",
-      "factLine": "SUSDAI (fluid-lending) on Base: TVL moved from $2.6M to $2.0M (-25.47% vs ~24h ago). APY is 0%. Source: DeFiLlama yields endpoint.",
-      "source": {
-        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
-        "fields": [
-          "pool (id)",
-          "chain",
-          "project",
-          "symbol",
-          "stablecoin",
-          "tvlUsd",
-          "underlyingTokens",
-          "apy",
-          "apyBase",
-          "apyReward",
-          "apyPct1D"
-        ],
-        "fetchedAt": "2026-10-26T08:26:49.624Z"
-      },
-      "summary": {
-        "text": null,
-        "source": "keyless — no LLM configured"
-      },
-      "rawFile": "raw-base-stable-2026-10-26T08-26-49.json",
-      "crosscheckEntry": null,
-      "crossRef": {
-        "claims": [
-          {
-            "id": "TVL",
-            "claim": "TVL $1,963,903",
-            "verdict": "UNVERIFIED",
-            "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
-            "via": "awaiting on-chain cross-check",
-            "link": null
-          }
-        ],
-        "sources": [],
-        "checkedAt": "2026-10-26T08:26:49.624Z"
       }
     }
   ]
