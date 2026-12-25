@@ -2,6 +2,138 @@
   "events": [
     {
       "type": "TVL_SHIFT",
+      "poolId": "511b7699-7b59-5d9a-83e0-1d805b10b4bc",
+      "pool": {
+        "id": "511b7699-7b59-5d9a-83e0-1d805b10b4bc",
+        "project": "morpho-midnight",
+        "symbol": "USDC",
+        "tvl": 2255139,
+        "apy": 5.57638,
+        "apyBase": 5.57638,
+        "apyReward": null,
+        "apyPct1D": -0.00735,
+        "underlyingTokens": [
+          "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+        ]
+      },
+      "before": {
+        "tvl": 863169,
+        "ts": 1798132957132
+      },
+      "after": {
+        "tvl": 2255139
+      },
+      "delta": 161.26,
+      "trigger": "TVL moved ≥ 25% vs ~24h ago",
+      "id": "EVT-1563",
+      "ts": "2026-12-25T16:26:35.516Z",
+      "factLine": "USDC (morpho-midnight) on Base: TVL moved from $863.2K to $2.3M (+161.26% vs ~24h ago). APY is 5.57638%. Source: DeFiLlama yields endpoint.",
+      "source": {
+        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
+        "fields": [
+          "pool (id)",
+          "chain",
+          "project",
+          "symbol",
+          "stablecoin",
+          "tvlUsd",
+          "underlyingTokens",
+          "apy",
+          "apyBase",
+          "apyReward",
+          "apyPct1D"
+        ],
+        "fetchedAt": "2026-12-25T16:26:35.516Z"
+      },
+      "summary": {
+        "text": null,
+        "source": "keyless — no LLM configured"
+      },
+      "rawFile": "raw-base-stable-2026-12-25T16-26-35.json",
+      "crosscheckEntry": null,
+      "crossRef": {
+        "claims": [
+          {
+            "id": "TVL",
+            "claim": "TVL $2,255,139",
+            "verdict": "UNVERIFIED",
+            "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
+            "via": "awaiting on-chain cross-check",
+            "link": null
+          }
+        ],
+        "sources": [],
+        "checkedAt": "2026-12-25T16:26:35.516Z"
+      }
+    },
+    {
+      "type": "TVL_SHIFT",
+      "poolId": "a7e28f73-d613-4ddf-ab90-756018fdf299",
+      "pool": {
+        "id": "a7e28f73-d613-4ddf-ab90-756018fdf299",
+        "project": "superform",
+        "symbol": "SUPERUSDC",
+        "tvl": 727640,
+        "apy": 9.50909,
+        "apyBase": 4.88264,
+        "apyReward": 4.62645,
+        "apyPct1D": 1.14832,
+        "underlyingTokens": [
+          "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+        ]
+      },
+      "before": {
+        "tvl": 568060,
+        "ts": 1798142630270
+      },
+      "after": {
+        "tvl": 727640
+      },
+      "delta": 28.09,
+      "trigger": "TVL moved ≥ 25% vs ~24h ago",
+      "id": "EVT-1564",
+      "ts": "2026-12-25T16:26:35.516Z",
+      "factLine": "SUPERUSDC (superform) on Base: TVL moved from $568.1K to $727.6K (+28.09% vs ~24h ago). APY is 9.50909%. Source: DeFiLlama yields endpoint.",
+      "source": {
+        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
+        "fields": [
+          "pool (id)",
+          "chain",
+          "project",
+          "symbol",
+          "stablecoin",
+          "tvlUsd",
+          "underlyingTokens",
+          "apy",
+          "apyBase",
+          "apyReward",
+          "apyPct1D"
+        ],
+        "fetchedAt": "2026-12-25T16:26:35.516Z"
+      },
+      "summary": {
+        "text": null,
+        "source": "keyless — no LLM configured"
+      },
+      "rawFile": "raw-base-stable-2026-12-25T16-26-35.json",
+      "crosscheckEntry": null,
+      "crossRef": {
+        "claims": [
+          {
+            "id": "TVL",
+            "claim": "TVL $727,640",
+            "verdict": "UNVERIFIED",
+            "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
+            "via": "awaiting on-chain cross-check",
+            "link": null
+          }
+        ],
+        "sources": [],
+        "checkedAt": "2026-12-25T16:26:35.516Z"
+      }
+    },
+    {
+      "type": "TVL_SHIFT",
       "poolId": "cca340f1-03e7-5097-8d7c-f07def190cc2",
       "pool": {
         "id": "cca340f1-03e7-5097-8d7c-f07def190cc2",
@@ -34544,163 +34676,6 @@
         ],
         "sources": [],
         "checkedAt": "2026-10-26T20:23:34.781Z"
-      }
-    },
-    {
-      "type": "APY_JUMP",
-      "poolId": "0c8567f8-ba5b-41ad-80de-00a71895eb19",
-      "pool": {
-        "id": "0c8567f8-ba5b-41ad-80de-00a71895eb19",
-        "project": "compound-v3",
-        "symbol": "USDC",
-        "tvl": 801589,
-        "apy": 7.45979,
-        "apyBase": 7.45979,
-        "apyReward": 0,
-        "apyPct1D": 1.16737,
-        "underlyingTokens": [
-          "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-        ]
-      },
-      "before": {
-        "apy": 3.8151,
-        "tvl": 918141
-      },
-      "after": {
-        "apy": 7.45979,
-        "tvl": 801589
-      },
-      "delta": 3.64,
-      "trigger": "APY rose ≥ 2 percentage points between consecutive scans",
-      "id": "EVT-1065",
-      "ts": "2026-10-26T20:23:34.781Z",
-      "factLine": "USDC (compound-v3) on Base: APY moved from 3.8151% to 7.45979% (+3.64 percentage points). TVL $801.6K. Source: DeFiLlama yields endpoint.",
-      "source": {
-        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
-        "fields": [
-          "pool (id)",
-          "chain",
-          "project",
-          "symbol",
-          "stablecoin",
-          "tvlUsd",
-          "underlyingTokens",
-          "apy",
-          "apyBase",
-          "apyReward",
-          "apyPct1D"
-        ],
-        "fetchedAt": "2026-10-26T20:23:34.781Z"
-      },
-      "summary": {
-        "text": null,
-        "source": "keyless — no LLM configured"
-      },
-      "rawFile": "raw-base-stable-2026-10-26T20-23-34.json",
-      "crosscheckEntry": null,
-      "crossRef": {
-        "claims": [
-          {
-            "id": "TVL",
-            "claim": "TVL $801,589",
-            "verdict": "UNVERIFIED",
-            "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
-            "via": "awaiting on-chain cross-check",
-            "link": null
-          }
-        ],
-        "sources": [],
-        "checkedAt": "2026-10-26T20:23:34.781Z"
-      }
-    },
-    {
-      "type": "APY_JUMP",
-      "poolId": "847c874f-d4e7-47ed-8870-97d2f24a8767",
-      "pool": {
-        "id": "847c874f-d4e7-47ed-8870-97d2f24a8767",
-        "project": "aerodrome-slipstream",
-        "symbol": "EURC-USDC",
-        "tvl": 514001,
-        "apy": 27.03399,
-        "apyBase": 27.03399,
-        "apyReward": 0,
-        "apyPct1D": 22.10221,
-        "underlyingTokens": [
-          "0x60a3E35Cc302bFA44Cb288Bc5a4F316Fdb1adb42",
-          "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
-        ]
-      },
-      "before": {
-        "apy": 10.88534,
-        "tvl": 513778
-      },
-      "after": {
-        "apy": 27.03399,
-        "tvl": 514001
-      },
-      "delta": 16.15,
-      "trigger": "APY rose ≥ 2 percentage points between consecutive scans",
-      "id": "EVT-1063",
-      "ts": "2026-10-26T17:26:44.392Z",
-      "factLine": "EURC-USDC (aerodrome-slipstream) on Base: APY moved from 10.88534% to 27.03399% (+16.15 percentage points). TVL $514.0K. Source: DeFiLlama yields endpoint.",
-      "source": {
-        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
-        "fields": [
-          "pool (id)",
-          "chain",
-          "project",
-          "symbol",
-          "stablecoin",
-          "tvlUsd",
-          "underlyingTokens",
-          "apy",
-          "apyBase",
-          "apyReward",
-          "apyPct1D"
-        ],
-        "fetchedAt": "2026-10-26T17:26:44.392Z"
-      },
-      "summary": {
-        "text": null,
-        "source": "keyless — no LLM configured"
-      },
-      "rawFile": "raw-base-stable-2026-10-26T17-26-44.json",
-      "crosscheckEntry": null,
-      "crossRef": {
-        "claims": [
-          {
-            "id": "TVL",
-            "claim": "TVL $514,001",
-            "verdict": "UNVERIFIED",
-            "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
-            "via": "awaiting on-chain cross-check",
-            "link": null
-          },
-          {
-            "id": "PEG",
-            "claim": "EURC treated as €-stable",
-            "verdict": "UNVERIFIED",
-            "detail": "peg reference unavailable this run",
-            "via": "CoinGecko",
-            "link": null
-          },
-          {
-            "id": "PEG",
-            "claim": "USDC treated as $-stable",
-            "verdict": "INDEPENDENT-SOURCE-MATCH",
-            "detail": "USDC at $0.99941 per CoinGecko (Δ -0.06% vs $1)",
-            "via": "CoinGecko /coins/usd-coin",
-            "link": "https://www.coingecko.com/en/coins/usd-coin"
-          }
-        ],
-        "sources": [
-          {
-            "name": "CoinGecko · USDC",
-            "url": "https://www.coingecko.com/en/coins/usd-coin",
-            "fetchedAt": "2026-10-26T17:26:44.392Z"
-          }
-        ],
-        "checkedAt": "2026-10-26T17:26:44.392Z"
       }
     }
   ]
