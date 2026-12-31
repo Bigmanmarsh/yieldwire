@@ -1,6 +1,73 @@
 {
   "events": [
     {
+      "type": "APY_JUMP",
+      "poolId": "724759e3-48d8-4ff6-ba11-505694cc2303",
+      "pool": {
+        "id": "724759e3-48d8-4ff6-ba11-505694cc2303",
+        "project": "ipor-fusion",
+        "symbol": "USDC",
+        "tvl": 656560,
+        "apy": 7.14593,
+        "apyBase": 7.14593,
+        "apyReward": 0,
+        "apyPct1D": 2.5444,
+        "underlyingTokens": [
+          "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+        ]
+      },
+      "before": {
+        "apy": 4.68793,
+        "tvl": 656583
+      },
+      "after": {
+        "apy": 7.14593,
+        "tvl": 656560
+      },
+      "delta": 2.46,
+      "trigger": "APY rose ≥ 2 percentage points between consecutive scans",
+      "id": "EVT-1590",
+      "ts": "2026-12-31T16:22:30.435Z",
+      "factLine": "USDC (ipor-fusion) on Base: APY moved from 4.68793% to 7.14593% (+2.46 percentage points). TVL $656.6K. Source: DeFiLlama yields endpoint.",
+      "source": {
+        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
+        "fields": [
+          "pool (id)",
+          "chain",
+          "project",
+          "symbol",
+          "stablecoin",
+          "tvlUsd",
+          "underlyingTokens",
+          "apy",
+          "apyBase",
+          "apyReward",
+          "apyPct1D"
+        ],
+        "fetchedAt": "2026-12-31T16:22:30.435Z"
+      },
+      "summary": {
+        "text": null,
+        "source": "keyless — no LLM configured"
+      },
+      "rawFile": "raw-base-stable-2026-12-31T16-22-30.json",
+      "crosscheckEntry": null,
+      "crossRef": {
+        "claims": [
+          {
+            "id": "TVL",
+            "claim": "TVL $656,560",
+            "verdict": "UNVERIFIED",
+            "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
+            "via": "awaiting on-chain cross-check",
+            "link": null
+          }
+        ],
+        "sources": [],
+        "checkedAt": "2026-12-31T16:22:30.435Z"
+      }
+    },
+    {
       "type": "TVL_SHIFT",
       "poolId": "ca125e22-b9c3-5422-b8e2-49e104121f77",
       "pool": {
@@ -34181,73 +34248,6 @@
           {
             "id": "TVL",
             "claim": "TVL $1,429,254",
-            "verdict": "UNVERIFIED",
-            "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
-            "via": "awaiting on-chain cross-check",
-            "link": null
-          }
-        ],
-        "sources": [],
-        "checkedAt": "2026-10-28T18:26:50.874Z"
-      }
-    },
-    {
-      "type": "APY_JUMP",
-      "poolId": "724759e3-48d8-4ff6-ba11-505694cc2303",
-      "pool": {
-        "id": "724759e3-48d8-4ff6-ba11-505694cc2303",
-        "project": "ipor-fusion",
-        "symbol": "USDC",
-        "tvl": 738417,
-        "apy": 10.32998,
-        "apyBase": 7.98239,
-        "apyReward": 2.34759,
-        "apyPct1D": 3.14037,
-        "underlyingTokens": [
-          "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
-        ]
-      },
-      "before": {
-        "apy": 7.93805,
-        "tvl": 738337
-      },
-      "after": {
-        "apy": 10.32998,
-        "tvl": 738417
-      },
-      "delta": 2.39,
-      "trigger": "APY rose ≥ 2 percentage points between consecutive scans",
-      "id": "EVT-1092",
-      "ts": "2026-10-28T18:26:50.874Z",
-      "factLine": "USDC (ipor-fusion) on Base: APY moved from 7.93805% to 10.32998% (+2.39 percentage points). TVL $738.4K. Source: DeFiLlama yields endpoint.",
-      "source": {
-        "endpoint": "DeFiLlama /yields → GET https://yields.llama.fi/pools",
-        "fields": [
-          "pool (id)",
-          "chain",
-          "project",
-          "symbol",
-          "stablecoin",
-          "tvlUsd",
-          "underlyingTokens",
-          "apy",
-          "apyBase",
-          "apyReward",
-          "apyPct1D"
-        ],
-        "fetchedAt": "2026-10-28T18:26:50.874Z"
-      },
-      "summary": {
-        "text": null,
-        "source": "keyless — no LLM configured"
-      },
-      "rawFile": "raw-base-stable-2026-10-28T18-26-50.json",
-      "crosscheckEntry": null,
-      "crossRef": {
-        "claims": [
-          {
-            "id": "TVL",
-            "claim": "TVL $738,417",
             "verdict": "UNVERIFIED",
             "detail": "on-chain cross-check unavailable this run (pool not in this run's checked set)",
             "via": "awaiting on-chain cross-check",
